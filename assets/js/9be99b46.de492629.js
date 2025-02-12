@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocusaurus=self.webpackChunkdocusaurus||[]).push([[81073],{33770:s=>{s.exports=JSON.parse('{"permalink":"/news/tags/\u5f00\u6e90","page":1,"postsPerPage":10,"totalPages":1,"totalCount":1,"blogDescription":"Blog","blogTitle":"\u6587\u7ae0"}')}}]);

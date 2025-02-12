@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocusaurus=self.webpackChunkdocusaurus||[]).push([[14229],{88890:s=>{s.exports=JSON.parse('{"name":"docusaurus-plugin-content-docs","id":"postgresql"}')}}]);

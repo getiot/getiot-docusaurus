@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocusaurus=self.webpackChunkdocusaurus||[]).push([[92910],{12934:s=>{s.exports=JSON.parse('{"title":"Log","description":"\u65e5\u5fd7\u5e93 ...","slug":"/category/log","permalink":"/foss/category/log","navigation":{"previous":{"title":"LinuxCNC","permalink":"/foss/linuxcnc"},"next":{"title":"zlog","permalink":"/foss/zlog"}}}')}}]);

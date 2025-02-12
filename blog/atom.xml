@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://getiot.tech/blog</id>
+    <title>人人都懂物联网 Blog</title>
+    <updated>2023-11-12T00:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://getiot.tech/blog"/>
+    <subtitle>人人都懂物联网 Blog</subtitle>
+    <icon>https://getiot.tech/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[我为什么创建 GetIoT.tech 网站]]></title>
+        <id>https://getiot.tech/blog/why-to-start-getiot-tech</id>
+        <link href="https://getiot.tech/blog/why-to-start-getiot-tech"/>
+        <updated>2023-11-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2014年，在我大学毕业时，我选择了 Engineer 作为职业生涯的起点，但是我发现我还有很多不懂的地方。于是在那段时间里，我买了很多和技术相关的书籍，不断地汲取知识。但是很快我又发现了新的问题 —— 纸质书无法实时检索，只能凭目录和记忆查找内容，另外，书实在是太重了，对于经常搬家的我来说是一个沉重的负担。所以从那时候起，我就开始思考 —— 如何才能把书读薄？]]></summary>
+        <content type="html"><![CDATA[<p>2014年，在我大学毕业时，我选择了 Engineer 作为职业生涯的起点，但是我发现我还有很多不懂的地方。于是在那段时间里，我买了很多和技术相关的书籍，不断地汲取知识。但是很快我又发现了新的问题 —— 纸质书无法实时检索，只能凭目录和记忆查找内容，另外，书实在是太重了，对于经常搬家的我来说是一个沉重的负担。所以从那时候起，我就开始思考 —— 如何才能把书读薄？</p>
+<p>我的解决办法就是做读书笔记。最早是用 Word 文档记录，但是当时的 Word 文档还无法跟踪修改、无法在线查看，所以我尝试了一些云笔记软件，并度过了一段愉快的学习时光。但是我感觉这种方式还是有一点不自由，作为一名软件工程师，我在想为什么不能像管理代码一样管理文档呢？</p>
+<p>在强烈的好奇心驱使下，我很快就发现了 Markdown，并被这种简单的文本格式深深吸引。2018年，我开始全面转向使用 Markdown + Git 的方式记录学习笔记。然而，经过两年的发展，我发现我居然创建了近百个文档类的 Git 仓库，而这其中大部分都是私有的，并且内容质量参差不齐。于是我开始思考如何更好地利用它们，以帮助我提高工作效率，避免编写重复的代码，并在此基础上，帮助更多初学者学习软件编程相关的工程知识。</p>
+<p>2020年，新冠疫情打破了原有的工作和生活节奏，我也正是在此期间决定要创建一个网站来分享我的开发笔记，并开始乐此不疲地琢磨网站的名字、域名、定位、框架选型等细节。由于我当时正在做物联网相关的开发工作，对 AIoT 技术非常感兴趣，并且从广义上来说，物联网是多项技术的融合，包括嵌入式软硬件、互联网、云计算、人工智能等等，因此我将网站内容设定为物联网相关技术，所以 IoT 就成了它的重要基因。</p>
+<p>然而对于名字和域名，我前前后后想了数十个却迟迟未能决定，不是域名早就被别人注册了就是觉得不够酷。就在一个阳光明媚的下午，我正在学习如何用少量的英语单词说出流利的口语，我发现 get 这个动词可以表达非常多的意思，比如 I get it 表示“我懂了”。于是 <strong><code>getiot.tech</code></strong> 这个域名就诞生了！与此同时，也诞生了“人人都懂物联网”这个中文名。2020年11月，网站的第一版搭建完成并正式部署上线。</p>
+<p>这就是我们这个网站诞生的故事~ 😎</p>]]></content>
+        <author>
+            <name>阿基米东</name>
+            <uri>https://github.com/luhuadong</uri>
+        </author>
+        <category label="里程碑" term="里程碑"/>
+    </entry>
+</feed>

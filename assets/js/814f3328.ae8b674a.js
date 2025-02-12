@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocusaurus=self.webpackChunkdocusaurus||[]).push([[52535],{45641:e=>{e.exports=JSON.parse('{"title":"\u6700\u8fd1\u53d1\u5e03","items":[{"title":"\u6211\u4e3a\u4ec0\u4e48\u521b\u5efa GetIoT.tech \u7f51\u7ad9","permalink":"/blog/why-to-start-getiot-tech","unlisted":false}]}')}}]);

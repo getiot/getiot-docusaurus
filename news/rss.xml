@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>人人都懂物联网 Blog</title>
+        <link>https://getiot.tech/news</link>
+        <description>人人都懂物联网 Blog</description>
+        <lastBuildDate>Mon, 27 Jan 2025 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>zh-CN</language>
+        <item>
+            <title><![CDATA[2025年全球十大 CEO 榜单]]></title>
+            <link>https://getiot.tech/news/brand-guardianship-index-2025</link>
+            <guid>https://getiot.tech/news/brand-guardianship-index-2025</guid>
+            <pubDate>Mon, 27 Jan 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[英国品牌评估咨询公司“品牌金融”（Brand Finance）发布“Brand Guardianship Index 2025”，评选出年度全球百大企业CEO（the world's top 100 Executive Leaders）。其中，微软纳德拉排名第一，苹果库克排名第二，英伟达黄仁勋排名第三。中国排名最高的是小米雷军在第八位，比亚迪王传福也进入了前十名。]]></description>
+            <content:encoded><![CDATA[<p>英国品牌评估咨询公司“品牌金融”（Brand Finance）发布“Brand Guardianship Index 2025”，评选出年度全球百大企业CEO（the world's top 100 Executive Leaders）。其中，微软纳德拉排名第一，苹果库克排名第二，英伟达黄仁勋排名第三。中国排名最高的是小米雷军在第八位，比亚迪王传福也进入了前十名。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="榜单列表">榜单列表<a href="https://getiot.tech/news/brand-guardianship-index-2025#%E6%A6%9C%E5%8D%95%E5%88%97%E8%A1%A8" class="hash-link" aria-label="榜单列表的直接链接" title="榜单列表的直接链接">​</a></h2>
+<p>表：全球百大企业 CEO 榜单前二十</p>
+<table><thead><tr><th style="text-align:center">排名</th><th style="text-align:center">姓名</th><th style="text-align:center">企业</th><th style="text-align:center">领域</th><th style="text-align:center">国家</th><th style="text-align:center">得分</th></tr></thead><tbody><tr><td style="text-align:center">1</td><td style="text-align:center">Satya Nadella（纳德拉）</td><td style="text-align:center">微软 Microsoft</td><td style="text-align:center">科技</td><td style="text-align:center">美国</td><td style="text-align:center">95.6</td></tr><tr><td style="text-align:center">2</td><td style="text-align:center">Tim Cook（库克）</td><td style="text-align:center">苹果 Apple</td><td style="text-align:center">科技</td><td style="text-align:center">美国</td><td style="text-align:center">93.2</td></tr><tr><td style="text-align:center">3</td><td style="text-align:center">黄仁勋（Jensen Huang）</td><td style="text-align:center">英伟达 NVIDIA</td><td style="text-align:center">半导体</td><td style="text-align:center">美国</td><td style="text-align:center">93.2</td></tr><tr><td style="text-align:center">4</td><td style="text-align:center">Benedetto Vigna</td><td style="text-align:center">法拉利 Ferrari</td><td style="text-align:center">汽车</td><td style="text-align:center">意大利</td><td style="text-align:center">89.9</td></tr><tr><td style="text-align:center">5</td><td style="text-align:center">Sundar Pichai（皮查伊）</td><td style="text-align:center">谷歌 Google</td><td style="text-align:center">媒体</td><td style="text-align:center">美国</td><td style="text-align:center">89.3</td></tr><tr><td style="text-align:center">6</td><td style="text-align:center">Elon Musk（马斯克）</td><td style="text-align:center">特斯拉 Tesla</td><td style="text-align:center">汽车</td><td style="text-align:center">美国</td><td style="text-align:center">89.1</td></tr><tr><td style="text-align:center">7</td><td style="text-align:center">Dr. Sultan Ahmed Al Jaber</td><td style="text-align:center">ADNOC</td><td style="text-align:center">石油和燃气</td><td style="text-align:center">阿联酋</td><td style="text-align:center">88.2</td></tr><tr><td style="text-align:center">8</td><td style="text-align:center">雷军</td><td style="text-align:center">小米</td><td style="text-align:center">科技</td><td style="text-align:center">中国</td><td style="text-align:center">86.8</td></tr><tr><td style="text-align:center">9</td><td style="text-align:center">Sashi Jagdishan</td><td style="text-align:center">HDFC Bank</td><td style="text-align:center">银行</td><td style="text-align:center">印度</td><td style="text-align:center">85.5</td></tr><tr><td style="text-align:center">10</td><td style="text-align:center">王传福</td><td style="text-align:center">比亚迪 BYD</td><td style="text-align:center">汽车</td><td style="text-align:center">中国</td><td style="text-align:center">84.5</td></tr><tr><td style="text-align:center">11</td><td style="text-align:center">Natarajan Chandrasekaran</td><td style="text-align:center">塔塔集团 Tata Group</td><td style="text-align:center">工程和建设</td><td style="text-align:center">印度</td><td style="text-align:center">83.7</td></tr><tr><td style="text-align:center">12</td><td style="text-align:center">Sheikh Ahmed Bin Saeed Al Maktoum</td><td style="text-align:center">阿联酋航空 Emirates</td><td style="text-align:center">航空公司</td><td style="text-align:center">阿联酋</td><td style="text-align:center">82.8</td></tr><tr><td style="text-align:center">13</td><td style="text-align:center">Stephen Squeri</td><td style="text-align:center">美国运通 American Express</td><td style="text-align:center">商业服务</td><td style="text-align:center">美国</td><td style="text-align:center">82.6</td></tr><tr><td style="text-align:center">14</td><td style="text-align:center">Mukesh Ambani（安巴尼）</td><td style="text-align:center">信实集团 Reliance Group</td><td style="text-align:center">石油和燃气</td><td style="text-align:center">印度</td><td style="text-align:center">82.5</td></tr><tr><td style="text-align:center">15</td><td style="text-align:center">Calvin McDonald</td><td style="text-align:center">Lululemon</td><td style="text-align:center">服饰</td><td style="text-align:center">加拿大</td><td style="text-align:center">82.4</td></tr><tr><td style="text-align:center">16</td><td style="text-align:center">Kevin Hourican</td><td style="text-align:center">Sysco</td><td style="text-align:center">商业服务</td><td style="text-align:center">美国</td><td style="text-align:center">82.0</td></tr><tr><td style="text-align:center">17</td><td style="text-align:center">Robert Isom</td><td style="text-align:center">美国航空 American Airlines</td><td style="text-align:center">航空公司</td><td style="text-align:center">美国</td><td style="text-align:center">81.9</td></tr><tr><td style="text-align:center">18</td><td style="text-align:center">Philip Daniele</td><td style="text-align:center">AutoZone</td><td style="text-align:center">零售</td><td style="text-align:center">美国</td><td style="text-align:center">81.8</td></tr><tr><td style="text-align:center">19</td><td style="text-align:center">Leena Nair</td><td style="text-align:center">香奈儿 Chanel</td><td style="text-align:center">服饰</td><td style="text-align:center">法国</td><td style="text-align:center">81.8</td></tr><tr><td style="text-align:center">20</td><td style="text-align:center">Salil Parekh</td><td style="text-align:center">Infosys</td><td style="text-align:center">信息技术服务</td><td style="text-align:center">印度</td><td style="text-align:center">81.7</td></tr></tbody></table>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="参考">参考<a href="https://getiot.tech/news/brand-guardianship-index-2025#%E5%8F%82%E8%80%83" class="hash-link" aria-label="参考的直接链接" title="�参考的直接链接">​</a></h2>
+<ul>
+<li><a href="https://www.163.com/dy/article/JMTJGR7M0511CRN2.html" target="_blank" rel="noopener noreferrer">2025全球CEO百强榜单</a></li>
+</ul>]]></content:encoded>
+            <category>行业</category>
+        </item>
+        <item>
+            <title><![CDATA[TIOBE 2024年年度编程语言榜单]]></title>
+            <link>https://getiot.tech/news/tiobe-index-2025</link>
+            <guid>https://getiot.tech/news/tiobe-index-2025</guid>
+            <pubDate>Sun, 19 Jan 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[Python 蝉联第一]]></description>
+            <content:encoded><![CDATA[<p><img decoding="async" loading="lazy" src="https://static.getiot.tech/tiobe-index-2025-banner.webp#center" alt="" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="python-蝉联第一">Python 蝉联第一<a href="https://getiot.tech/news/tiobe-index-2025#python-%E8%9D%89%E8%81%94%E7%AC%AC%E4%B8%80" class="hash-link" aria-label="Python 蝉联第一的直接链接" title="Python 蝉联第一的直接链接">​</a></h2>
+<p>TIOBE 2024年度指数发布，Python 荣获 “TIOBE 2024 年年度最佳编程语言” 称号。受人工智能（AI）影响，Python 在2024年的涨幅高达 9.3%，这远远领先于其竞争对手。毫不夸张地说，Python 现在已经无处不在，它是许多领域无可争议的默认语言，它甚至可能成为 TIOBE 指数中史上排名最高的语言。</p>
+<p>与此同时，2024 年 TIOBE 指数前十名中发生了两件有趣的事情。C 语言丢失了很多人气，被 C++ 和 Java 超越了。其主要原因是，在许多嵌入式软件系统中，C 被 C++ 所取代。Java 和 C++ 目前正在争夺前 2 名的位置。另一件有趣的事情是，PHP 最终离开了前 10，取而代之的是 Go，它成了前 10 的常驻客。</p>
+<p>另外，许多开发者都在关注的 Rust 和 Kotlin 在 2024 年怎么样呢？Rust 仍然越来越受欢迎，尽管 Rust 程序的速度惊人，但不幸的是，它陡峭的学习曲线永远不会使其成为普通程序员的通用语言。而 Kotlin 则让人感到失望，它似乎没有突破，甚至在 2024 年失去了（可能是永久性的）前 20 的位置。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="tiobe-2024-排行榜前-20-名">TIOBE 2024 排行榜前 20 名<a href="https://getiot.tech/news/tiobe-index-2025#tiobe-2024-%E6%8E%92%E8%A1%8C%E6%A6%9C%E5%89%8D-20-%E5%90%8D" class="hash-link" aria-label="TIOBE 2024 排行榜前 20 名的直接链接" title="TIOBE 2024 排行榜前 20 名的直接链接">​</a></h2>
+<table><thead><tr><th style="text-align:center">2025年1月</th><th style="text-align:center">2024年1月</th><th style="text-align:center">变化</th><th style="text-align:center">编程语言</th><th style="text-align:center">市场份额</th><th style="text-align:center">增长率</th></tr></thead><tbody><tr><td style="text-align:center">1</td><td style="text-align:center">1</td><td style="text-align:center"></td><td style="text-align:center">Python</td><td style="text-align:center">23.28%</td><td style="text-align:center">+9.32%</td></tr><tr><td style="text-align:center">2</td><td style="text-align:center">3</td><td style="text-align:center">↗</td><td style="text-align:center">C++</td><td style="text-align:center">10.29%</td><td style="text-align:center">+0.33%</td></tr><tr><td style="text-align:center">3</td><td style="text-align:center">4</td><td style="text-align:center">↗</td><td style="text-align:center">Java</td><td style="text-align:center">10.15%</td><td style="text-align:center">+2.28%</td></tr><tr><td style="text-align:center">4</td><td style="text-align:center">2</td><td style="text-align:center">↘</td><td style="text-align:center">C</td><td style="text-align:center">8.86%</td><td style="text-align:center">-2.59%</td></tr><tr><td style="text-align:center">5</td><td style="text-align:center">5</td><td style="text-align:center"></td><td style="text-align:center">C#</td><td style="text-align:center">4.45%</td><td style="text-align:center">-2.71%</td></tr><tr><td style="text-align:center">6</td><td style="text-align:center">6</td><td style="text-align:center"></td><td style="text-align:center">JavaScript</td><td style="text-align:center">4.20%</td><td style="text-align:center">+1.43%</td></tr><tr><td style="text-align:center">7</td><td style="text-align:center">11</td><td style="text-align:center">↗↗</td><td style="text-align:center">Go</td><td style="text-align:center">2.61%</td><td style="text-align:center">+1.24%</td></tr><tr><td style="text-align:center">8</td><td style="text-align:center">9</td><td style="text-align:center">↗</td><td style="text-align:center">SQL</td><td style="text-align:center">2.41%</td><td style="text-align:center">+0.95%</td></tr><tr><td style="text-align:center">9</td><td style="text-align:center">8</td><td style="text-align:center">↘</td><td style="text-align:center">Visual Basic</td><td style="text-align:center">2.37%</td><td style="text-align:center">+0.77%</td></tr><tr><td style="text-align:center">10</td><td style="text-align:center">12</td><td style="text-align:center">↗</td><td style="text-align:center">Fortran</td><td style="text-align:center">2.04%</td><td style="text-align:center">+0.94%</td></tr><tr><td style="text-align:center">11</td><td style="text-align:center">13</td><td style="text-align:center">↗</td><td style="text-align:center">Delphi/Object Pascal</td><td style="text-align:center">1.79%</td><td style="text-align:center">+0.70%</td></tr><tr><td style="text-align:center">12</td><td style="text-align:center">10</td><td style="text-align:center">↘</td><td style="text-align:center">Scratch</td><td style="text-align:center">1.55%</td><td style="text-align:center">+0.11%</td></tr><tr><td style="text-align:center">13</td><td style="text-align:center">7</td><td style="text-align:center">↘↘</td><td style="text-align:center">PHP</td><td style="text-align:center">1.38%</td><td style="text-align:center">-0.41%</td></tr><tr><td style="text-align:center">14</td><td style="text-align:center">19</td><td style="text-align:center">↗↗</td><td style="text-align:center">Rust</td><td style="text-align:center">1.16%</td><td style="text-align:center">+0.37%</td></tr><tr><td style="text-align:center">15</td><td style="text-align:center">14</td><td style="text-align:center">↘</td><td style="text-align:center">MATLAB</td><td style="text-align:center">1.07%</td><td style="text-align:center">+0.09%</td></tr><tr><td style="text-align:center">16</td><td style="text-align:center">18</td><td style="text-align:center">↗</td><td style="text-align:center">Ruby</td><td style="text-align:center">1.06%</td><td style="text-align:center">+0.25%</td></tr><tr><td style="text-align:center">17</td><td style="text-align:center">15</td><td style="text-align:center">↘</td><td style="text-align:center">Assembly language</td><td style="text-align:center">1.01%</td><td style="text-align:center">+0.10%</td></tr><tr><td style="text-align:center">18</td><td style="text-align:center">23</td><td style="text-align:center">↗↗</td><td style="text-align:center">R</td><td style="text-align:center">1.00%</td><td style="text-align:center">+0.27%</td></tr><tr><td style="text-align:center">19</td><td style="text-align:center">16</td><td style="text-align:center">↘</td><td style="text-align:center">Swift</td><td style="text-align:center">0.99%</td><td style="text-align:center">+0.10%</td></tr><tr><td style="text-align:center">20</td><td style="text-align:center">20</td><td style="text-align:center"></td><td style="text-align:center">COBOL</td><td style="text-align:center">0.95%</td><td style="text-align:center">+0.17%</td></tr></tbody></table>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="关于-tiobe-指数">关于 TIOBE 指数<a href="https://getiot.tech/news/tiobe-index-2025#%E5%85%B3%E4%BA%8E-tiobe-%E6%8C%87%E6%95%B0" class="hash-link" aria-label="关于 TIOBE 指数的直接链接" title="关于 TIOBE 指数的直接链接">​</a></h2>
+<p>TIOBE 编程社区指数是一个衡量编程语言受欢迎程度的指标。该指数每月更新一次，评级基于全球熟练工程师的数量、课程和第三方供应商。使用谷歌、必应、雅虎、维基百科、亚马逊、YouTube 和百度等流行搜索引擎来计算评级。</p>
+<p>值得注意的是，TIOBE 指数并不是用于衡量哪个是最好的编程语言或编写最多代码行的语言。该指数更多用于检查你的编程技能是否仍然是最新的，或者帮助你在开始构建新的软件系统时做出关于应采用哪种编程语言的战略决策。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="参考">参考<a href="https://getiot.tech/news/tiobe-index-2025#%E5%8F%82%E8%80%83" class="hash-link" aria-label="参考的直接链接" title="参考的直接链接">​</a></h2>
+<ul>
+<li><a href="https://www.tiobe.com/tiobe-index/" target="_blank" rel="noopener noreferrer">TIOBE Index for January 2025</a></li>
+</ul>]]></content:encoded>
+            <category>行业</category>
+        </item>
+        <item>
+            <title><![CDATA[全球前五大 Wi-Fi 芯片公司]]></title>
+            <link>https://getiot.tech/news/top-5-wifi-chip-companies-2024</link>
+            <guid>https://getiot.tech/news/top-5-wifi-chip-companies-2024</guid>
+            <pubDate>Sat, 18 Jan 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[2024年数据，大 Wi-Fi 市场目前位居全球前五依次是 MediaTek（联发科）、Qualcomm（高通）、Realtek（瑞昱）、Broadcom（博通）、乐鑫科技（Espressif）。而排在第六的是 Infineon（英飞凌）。]]></description>
+            <content:encoded><![CDATA[<p><img decoding="async" loading="lazy" src="https://static.getiot.tech/2024-top5-wifi-chip-companies-banner.webp#center" alt="" class="img_ev3q"></p>
+<p>2024年数据，大 Wi-Fi 市场目前位居全球前五依次是 MediaTek（联发科）、Qualcomm（高通）、Realtek（瑞昱）、Broadcom（博通）、乐鑫科技（Espressif）。而排在第六的是 Infineon（英飞凌）。</p>
+<p>根据调查机构 TSR 的分类，大 Wi-Fi 市场分为移动设备（智能手机/平板电脑）、网络设备（AP/路由器/网关）、消费电子设备（电视、OTT、智能音箱、游戏机）、物联网设备（MCU Wi-Fi）和汽车 Wi-Fi 芯片。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="mediatek">MediaTek<a href="https://getiot.tech/news/top-5-wifi-chip-companies-2024#mediatek" class="hash-link" aria-label="MediaTek的直接链接" title="MediaTek的直接链接">​</a></h2>
+<p>MediaTek（联发科，简写 MTK）1997年成立于中国台湾省新竹市，最初是台湾联华电子工作12年的蔡明介受命领导联电的集成电路设计部门独立创业所成立，主要负责研发光盘存储技术和 DVD 芯片产品。2001年，联发科正式成立专门小组进行无线通信芯片的研发。同年，联发科在台湾证券交易所上市，股价从最低点时的230元台币涨到2002年的783元台币，成为台湾的一代“股王”。</p>
+<p>2003年，联发科研发的手机芯片面世，2004年推出“一站式手机解决方案”。2007年，中国取消手机牌照核准制度，大大降低了制造手机的门槛，联发科顺势拿下了中国内地手机芯片市场 90% 的份额，一跃成为世界前三大 IC 设计厂商。由于这一时期是“山寨机”泛滥的时代，因此联发科也被冠上“山寨”的代名词。</p>
+<p>如今，MTK 已成长为全球第五大无晶圆厂半导体公司，在移动终端、智能家居应用、无线连接技术及物联网产品等市场位居领先地位。每年约有 20 亿台搭载 MediaTek 芯片的终端产品在全球上市，在智能音箱和智能屏幕设备的芯片市场占据较高份额。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="qualcomm">Qualcomm<a href="https://getiot.tech/news/top-5-wifi-chip-companies-2024#qualcomm" class="hash-link" aria-label="Qualcomm的直接链接" title="Qualcomm的直接链接">​</a></h2>
+<p>Qualcomm（高通）成立于1985年，由加州大学圣地亚哥分校教授厄文·马克·雅各布和安德鲁·维特比创建，总部设于美国加州圣地亚哥。是一家半导体暨无线电通信技术研发公司，致力于开发和商业化用于移动设备和其他无线产品的基础技术和产品。</p>
+<p>高通公司是全球 3G、4G 与 5G 技术研发的领先企业，其技术专利和产品几乎覆盖了世界上所有电信设备和消费电子设备的品牌。毫不夸张地说，世界上每卖出一部智能手机，都需要向高通缴纳专利费。高通最早是靠 CDMA 发家的，在 2G 时代主流技术都集中在 TDMA 时，高通公司就开始 CDMA 的研发，因为手上掌握了 CDMA 技术无数的核心专利，因此赚得盆满钵满。如今，高通的主要收益来自于两部分 —— 专利授权和手机基带芯片（负责无线通信功能的核心芯片）出售。</p>
+<p>在过去30年中，高通在研发领域投入的资金超过440亿美元，其在全球申请和拥有的专利超过13万项。这些技术以蜂窝通信为中心，包括标准基本专利和非基本专利（其中标准基本专利是指对设备是至关重要的技术标准）。巨大的专利保护伞是高通公司获得长足发展的关键，但过高的专利授权费被业界称为“高通税”。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="realtek">Realtek<a href="https://getiot.tech/news/top-5-wifi-chip-companies-2024#realtek" class="hash-link" aria-label="Realtek的直接链接" title="Realtek的直接链接">​</a></h2>
+<p>Realtek（瑞昱半导体）成立于1987年，是一家中国台湾的无晶圆厂半导体公司，总部位于台湾「硅谷」的新竹科学园区。Realtek公司以新台币200万起家，凭借当年几位年轻工程师的热情与毅力，走过艰辛的草创时期到今日具世界领导地位的专业 IC 设计公司。</p>
+<p>Realtek 最初是生产电脑周边用品，后来开始研发网络芯片，并于1991年推出台湾首颗自行研发的以太网路卡控制器 RTL8002。1995年9月成为台湾第一家取得 ISO9001 认证之 IC 设计公司，1998年在台证所挂牌上市。2006年9月取得 ISO14001 认证，2015年，瑞昱的营业额已达新台币317亿元，成为全球第15大 IC 设计公司，也是台湾第三大 IC 设计公司。目前 Realtek 已在全世界建立了非常完善的销售系统，通过 Realtek 代理商继续提供先进的芯片解决方案。</p>
+<p>由于 Realtek 瑞昱的商标是一个写着“RMC”字样的螃蟹图案，早期网络芯片与音效芯片都是独立的 PCI 接口卡时，产品性价比相当高，被电脑爱好者昵称为“螃蟹卡”。迄今，半数以上的 Windows 台式机和笔记本电脑均内置其声卡。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="broadcom">Broadcom<a href="https://getiot.tech/news/top-5-wifi-chip-companies-2024#broadcom" class="hash-link" aria-label="Broadcom的直接链接" title="Broadcom的直接链接">​</a></h2>
+<p>Broadcom（博通）成立于1991年，总部位于美国加州尔湾。最早由加州大学洛杉矶分校工程学教授山缪利（Henry Samueli）和他的博士班学生尼可拉斯（Henry T. Nicholas III）在美国加州尔湾小镇创立，以开发机顶盒的宽带通信芯片为主。</p>
+<p>2000年网络泡沫化，博通陷入困境，亏损累计共65亿美元，股价滑落到十元以下，博通裁掉500名员工。2003年，尼可拉斯离开博通，博通在当年度推出全球第一个 802.11b 单片机，随后又成为任天堂 Wii 游戏机无线局域网芯片组的供应商。2015年，安华高科技以170亿美元现金与200亿美元的股票合共斥资370亿美元并购了博通，博通成为「博通有限」的子公司。</p>
+<p>Broadcom 现任 CEO 是出生在马来西亚槟城的马来西亚人陈福阳（Hock E. Tan）。在他的领导下，博通公司已成长为一家先进的全球基础架构技术企业，为世界各地的客户设计、开发和提供半导体和基础架构软件解决方案。2022年5月，博通宣布以610亿美元收购云计算厂商 VMWare，成为芯片史上的最大并购。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="乐鑫科技">乐鑫科技<a href="https://getiot.tech/news/top-5-wifi-chip-companies-2024#%E4%B9%90%E9%91%AB%E7%A7%91%E6%8A%80" class="hash-link" aria-label="乐鑫科技的直接链接" title="乐鑫科技的直接链接">​</a></h2>
+<p>乐鑫科技（Espressif）是一家全球化的无晶圆厂半导体公司，成立于2008年，总部位于上海市，在中国、捷克、印度、新加坡和巴西均设有办公地，团队来自约30个国家和地区。</p>
+<p>2018年，乐鑫科技得到了英特尔（Intel）的投资；2019年，乐鑫科技在上交所科创板上市，复星国际、京东方、美的集团、海尔集团等企业间接持股乐鑫科技。2015年，乐鑫科技成为小米科技的 Wi-Fi 芯片供应商。</p>
+<p>乐鑫的主要产品是 AIoT 芯片及其软件，包括单模 Wi-Fi 芯片 ESP 8266 和 2016 年推出的双模 ESP32。乐鑫公司以 B2D2B 特有商业模式，提供各类开发板、编译器、丰富并且开源的开发框架、操作系统，并推出支持 Google、Apple 和 Amazon SDK 工具以快速接入相应平台。已经成为 Wi-Fi MCU 领先企业，具有较强的国产替代实力和国际市场竞争力。</p>
+<p>最近，乐鑫还与豆包合作共同推动 AI 应用在硬件领域的发展。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="infineon">Infineon<a href="https://getiot.tech/news/top-5-wifi-chip-companies-2024#infineon" class="hash-link" aria-label="Infineon的直接链接" title="Infineon的直接链接">​</a></h2>
+<p>Infineon（英飞凌）于1999年4月1日在德国慕尼黑正式成立，是全球领先的半导体公司之一。其前身是西门子（Siemens）集团的半导体部门，于1999年独立，2000年上市。</p>
+<p>自成立之日起，英飞凌也一直是全球半导体厂商排名前10的厂商。其主要产品包括功率器件、电池管理IC、存储、射频与无线控制、传感器、晶体管、二极管、微控制器、安全和智能卡解决方案、以及时钟等产品。其产品主要应用于工业、汽车、消费、航天和国防、通信以及计算等市场领域。</p>
+<p>据英飞凌2023财年财报显示，在全球有58,600名员工、69个研发机构、17个生产工厂，2023财年其四大事业部汽车电子（ATV）、零碳工业功率（GIP）、电源与传感系统（PSS）、安全互联系统（CSS）的营收占比分别为51%、13%、23%、13%。市场地位方面，在汽车电子和功率系统领域排名第一，微控制器领域排名第二（Gartner）。</p>]]></content:encoded>
+            <category>行业</category>
+            <category>半导体</category>
+        </item>
+        <item>
+            <title><![CDATA[2025年推荐学习的20个RTOS]]></title>
+            <link>https://getiot.tech/news/2025-best-rtos-top20</link>
+            <guid>https://getiot.tech/news/2025-best-rtos-top20</guid>
+            <pubDate>Sun, 05 Jan 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[RTOS，通常称为嵌入式实时操作系统，它是智能家电、物联网设备、工业制造、汽车系统、航空系统等背后默默付出的英雄。毫不夸张地说，RTOS 广泛分布在地球的各个角落。]]></description>
+            <content:encoded><![CDATA[<p><img decoding="async" loading="lazy" src="https://static.getiot.tech/2025-best-rtos-top20-banner.webp#center" alt="" class="img_ev3q"></p>
+<p>RTOS，通常称为嵌入式实时操作系统，它是智能家电、物联网设备、工业制造、汽车系统、航空系统等背后默默付出的英雄。毫不夸张地说，RTOS 广泛分布在地球的各个角落。</p>
+<p>RTOS 最初的设计目标是为了更好地管理硬件资源，但随着时代的发展，RTOS 也支持越来越的功能。据不完全统计，全球有三千多种 RTOS，显然，并非所有的 RTOS 都是相同的，因此你需要了解它们，才能为你的项目选择最合适的 RTOS。毕竟，将可穿戴设备上使用的 RTOS 用到汽车上是不合适的。</p>
+<p>本文将列出 20 个值得推荐的 RTOS，无论是学生还是工程师，在 2025 年都值得花些时间好好研究它们。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="freertos">FreeRTOS<a href="https://getiot.tech/news/2025-best-rtos-top20#freertos" class="hash-link" aria-label="FreeRTOS的直接链接" title="FreeRTOS的直接链接">​</a></h2>
+<p>FreeRTOS 被广泛认为是最受欢迎的开源 RTOS，遵循 MIT 开源协议，能免费用于商业项目。自 2017 年以来由亚马逊拥有，它为各种处理器架构提供广泛的支持，是嵌入式系统和微控制器的一款简约而强大的 RTOS。</p>
+<p>FreeRTOS 内核精简，极小的 ROM 与 RAM 占用，使其在资源极度受限的微控制器上也游刃有余，像低成本的 8 位、16 位单片机。任务调度灵活，提供抢占式、时间片轮转等多种调度方式，确保高优先级任务迅速执行。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="safertos">SafeRTOS<a href="https://getiot.tech/news/2025-best-rtos-top20#safertos" class="hash-link" aria-label="SafeRTOS的直接链接" title="SafeRTOS的直接链接">​</a></h2>
+<p>SafeRTOS 是由 WHIS 团队创建的安全关键 RTOS，它基于 FreeRTOS 内核的功能模型，但并不是 FreeRTOS 内核。它专注于需要安全认证的应用，例如医疗、汽车和工业领域。</p>
+<p>它获得了 IEC 61508 SIL3 和 ISO 26262 ASILD 等认证，由 TÜV SÜD 颁发，并以最小的资源利用率提供强大的可靠性和高性能。因此，它也是工业、汽车、医疗等行业的理想选择。同时，由于它基于 FreeRTOS 功能模型进行了调整，用户可以通过受支持的迁移路径无缝过渡到 SafeRTOS。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="zephyr">Zephyr<a href="https://getiot.tech/news/2025-best-rtos-top20#zephyr" class="hash-link" aria-label="Zephyr的直接链接" title="Zephyr的直接链接">​</a></h2>
+<p>Zephyr 由 Linux Foundation 托管，得到了英特尔等众多半导体厂商的大力支持，近年来开源社区活跃度越来越高。Zephyr 注重安全性和多功能性，与不断发展的各种硬件环境的需求相一致，使其成为各种实时应用的有前途的选择。</p>
+<p>Zephyr 支持多种硬件架构，包括 ARM（Cortex-A、Cortex-R 和 Cortex-M）、Intel x86、ARC、Nios II、Tensilica Xtensa、RISC-V、SPARC 和 MIPS。同时，由于 Zephyr 是开源和可扩展的，专为资源受限的设备进行了优化，支持从嵌入式传感器到完整的物联网系统。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="rt-thread">RT-Thread<a href="https://getiot.tech/news/2025-best-rtos-top20#rt-thread" class="hash-link" aria-label="RT-Thread的直接链接" title="RT-Thread的直接链接">​</a></h2>
+<p>RT-Thread 是国内最早、最活跃的开源 RTOS 平台，它不仅拥有高可靠的 RTOS 内核，还有日志型高可靠文件系统、低功耗技术、Persimmon GUI 图形库、智能音频等，以及庞大的软件包生态。</p>
+<p>目前，RT-Thread 已经成为市面上装机量最大（超 20 亿台）、开发者数量最多、软硬件生态最好的嵌入式操作系统之一，被广泛应用于智能家居、安防、工业车载、穿戴、智慧城市等众多行业领域。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="openharmony">OpenHarmony<a href="https://getiot.tech/news/2025-best-rtos-top20#openharmony" class="hash-link" aria-label="OpenHarmony的直接链接" title="OpenHarmony的直接链接">​</a></h2>
+<p>OpenHarmony 是由开放原子开源基金会孵化及运营的开源操作系统，由于政策资源的倾斜，其发展前景光明，不容小觑。OpenHarmony 采用多内核设计，可根据设备的资源限制选择 Linux 或 LiteOS 等不同内核，内核抽象层（KAL）隐藏了内核实现的差异，为上层提供基本的内核能力，包括进程和线程管理、内存管理、文件系统、网络管理和外设管理等。</p>
+<p>OpenHarmony 适用于多种场景，如智能家居、智能穿戴、智能交通、智能制造等领域，目前已经在多个行业实现商业化应用。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="openvela">OpenVela<a href="https://getiot.tech/news/2025-best-rtos-top20#openvela" class="hash-link" aria-label="OpenVela的直接链接" title="OpenVela的直接链接">​</a></h2>
+<p>OpenVela 是小米公司自研并开源的物联网嵌入式操作系统，其设计注重模块化与可扩展性，能灵活适应多样的物联网应用场景，支持从仅配备 32K RAM 的微型 BLE 模块到拥有 256M RAM 的智能音箱等多种硬件配置。</p>
+<p>OpenVela 基于 Apache NuttX 内核，该内核的最大特点是高度兼容 POSIX 接口，这意味着在其他标准操作系统上开发的软件可以轻松迁移到 OpenVela，几乎无需额外工作。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="openeuler-embedded">OpenEuler Embedded<a href="https://getiot.tech/news/2025-best-rtos-top20#openeuler-embedded" class="hash-link" aria-label="OpenEuler Embedded的直接链接" title="OpenEuler Embedded的直接链接">​</a></h2>
+<p>广义来说，OpenEuler 是一款开源、免费的 Linux 发行版操作系统，拥有活跃的社区。它的前身是华为 EulerOS 系统，在捐献给开放原子开源基金会后，得到了新的发展。</p>
+<p>OpenEuler Embedded 是指 OpenEuler 在嵌入式场景下的 Linux 版本，它基于 Yocto 项目的构建系统，可通过精细的组件定制机制，根据目标硬件的资源状况和应用的功能需求，精确地选择要包含在最终镜像中的软件组件，构建出高度精简且功能针对性强的嵌入式系统。</p>
+<p>OpenEuler Embedded 支持嵌入式虚拟化弹性底座、openAMP 轻量化混合部署方案，可以在 Linux 系统上实现硬实时任务的调度和执行，因此适用于工业控制、机器人、物联网等多种嵌入式应用场景。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="keil-rtx">Keil RTX<a href="https://getiot.tech/news/2025-best-rtos-top20#keil-rtx" class="hash-link" aria-label="Keil RTX的直接链接" title="Keil RTX的直接链接">​</a></h2>
+<p>Keil RTX 是一款免费使用的 RTOS，专为 ARM Cortex-M 设备定制。它为开发人员提供了一个结构良好且高效的平台，支持多任务处理，具有灵活的调度功能 – 包括循环、抢占和协同等算法，以及低中断延迟。</p>
+<p>Keil RTX 还支持一系列同步机制，如邮箱、信号量、互斥锁和定时器，用于多线程和线程安全操作。它还可以在 MDK-ARM 中进行内核感知调试。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="vxworks">VxWorks<a href="https://getiot.tech/news/2025-best-rtos-top20#vxworks" class="hash-link" aria-label="VxWorks的直接链接" title="VxWorks的直接链接">​</a></h2>
+<p>VxWorks 不是开源的，而是一个商业 RTOS。它支持许多 CPU 架构，包括 AMD、Intel、POWER、ARM 和 RISC-V，支持多核非对称多处理（AMP）、对称多处理（SMP）、混合模式和多操作系统配置。</p>
+<p>VxWorks 有着超高的实时性能，任务调度的延迟极低，在通信、航空航天这类对响应速度要求苛刻的领域备受青睐。无论是高端的航空机载计算机，还是工业通信基站主控板，都能稳定适配。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="embos">embOS<a href="https://getiot.tech/news/2025-best-rtos-top20#embos" class="hash-link" aria-label="embOS的直接链接" title="embOS的直接链接">​</a></h2>
+<p>embOS 由德国公司 Segger 开发的 RTOS，该公司专注于嵌入式系统调试设备。embOS 的主要重点是工业和汽车应用，它具有零中断延迟、最小内存消耗和优化的高速 RAM 和 ROM 使用。它还可以在具有8位、16位和32位处理器的平台上使用，因此在不同的 CPU 上具有很高的可移植性。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="threadx">ThreadX<a href="https://getiot.tech/news/2025-best-rtos-top20#threadx" class="hash-link" aria-label="ThreadX的直接链接" title="ThreadX的直接链接">​</a></h2>
+<p>ThreadX 是专为嵌入式物联网应用定制的高级 RTOS，2023年微软 Azure 将其在 MIT 许可证下开源，并捐赠给 Eclipse 基金会。它是最受欢迎的 RTOS之一，在全球数十亿产品中部署，并广泛用于从消费设备到医疗电子和工业控制等各种应用。</p>
+<p>ThreadX 以超紧凑的内核闻名，开源且免费，极小的代码尺寸适配资源匮乏的嵌入式设备，哪怕是存储容量仅几十 KB 的单片机。它的线程调度极为高效，能在瞬间切换线程，维持多线程协同运作，确保实时性任务即刻执行，比如小型传感器实时数据采集与传输任务。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ecos">eCos<a href="https://getiot.tech/news/2025-best-rtos-top20#ecos" class="hash-link" aria-label="eCos的直接链接" title="eCos的直接链接">​</a></h2>
+<p>eCos 作为开源的嵌入式操作系统，最大亮点是高度可配置性。开发者依据目标设备的资源状况，像内存大小、处理器性能，灵活调整系统组件，精准打造贴合项目需求的定制系统。它跨平台能力优异，适配多种处理器架构，降低硬件选型局限。在网络设备领域，如小型家用路由器，利用其开源特性可按需优化网络协议栈；工业自动化场景里，也能配合不同传感器、执行器灵活裁剪，实现高效稳定运行。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="nucleus-rtos">Nucleus RTOS<a href="https://getiot.tech/news/2025-best-rtos-top20#nucleus-rtos" class="hash-link" aria-label="Nucleus RTOS的直接链接" title="Nucleus RTOS的直接链接">​</a></h2>
+<p>Nucleus RTOS 是商业操作系统，有着卓越的性能表现。它的内核高效，任务调度算法先进，在复杂任务场景下，依然能保障关键任务实时响应，因此常用于航空航天、国防等高要求领域。系统稳定性极强，历经长时间严苛测试，可承受极端环境与复杂工况。配套丰富的中间件与驱动库，无论是飞行器的飞控系统，还是国防装备的监控模块，都能借助这些资源加速项目落地，不过商业属性意味着成本考量不可忽视。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="µcos">µC/OS<a href="https://getiot.tech/news/2025-best-rtos-top20#%C2%B5cos" class="hash-link" aria-label="µC/OS的直接链接" title="µC/OS的直接链接">​</a></h2>
+<p>µC/OS（Micrium OS）是经典的 RTOS，代码清晰易懂，学习门槛较低，对于初涉嵌入式领域的开发者十分友好。虽然随着其他 RTOS 的崛起，µC/OS 活跃度和市场占有率大幅下降，但由于其内核小巧、资源占用少，可在 8 位、16 位等低端微控制器上顺畅运行，因此依然广泛应用于工业控制的小型 PLC、智能家居的简易控制模块。</p>
+<p>µC/OS 支持多任务管理，任务切换迅速，能精准把控任务优先级，保障实时性任务优先执行。配套的文档与教程丰富，开发者遇到难题时，容易从官方资料中找到解决方案。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="qnx">QNX<a href="https://getiot.tech/news/2025-best-rtos-top20#qnx" class="hash-link" aria-label="QNX的直接链接" title="QNX的直接链接">​</a></h2>
+<p>QNX 广泛应用于汽车和工业控制领域，以其实时性能和可靠性而闻名。其在汽车电子领域表现卓越，据统计，超 70% 的中国智能汽车仪表 OS 市场被它占据。</p>
+<p>微内核架构让系统组件相互隔离，即便某个部分出错，也不致引发系统崩溃，极大提升可靠性。实时响应速度极快，能瞬间处理汽车上繁多的传感器数据，像车速、胎压监测，保障驾驶安全。经过严苛的汽车行业标准认证，符合功能安全要求，为汽车智能化升级持续护航。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="lynxos">LynxOS<a href="https://getiot.tech/news/2025-best-rtos-top20#lynxos" class="hash-link" aria-label="LynxOS的直接链接" title="LynxOS的直接链接">​</a></h2>
+<p>LynxOS 是美国 Lynx Software 推出的一款应用于嵌入式系统上的类 Unix 实时操作系统。虽然 LynxOS 是一种 Linux 兼容操作系统，但它却是硬实时的。</p>
+<p>LynxOS 在航空航天、国防工业、电信系统中一直很受欢迎，专注于虚拟化技术。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="pikeos">PikeOS<a href="https://getiot.tech/news/2025-best-rtos-top20#pikeos" class="hash-link" aria-label="PikeOS的直接链接" title="PikeOS的直接链接">​</a></h2>
+<p>PikeOS 是一款为工业和汽车市场创建的商业 RTOS，也是一款专为实现最高功能与信息安全而设计的分离内核实时操作系统。PikeOS 技术已通过多项认证标准，包括 DO-178C、IEC 61508、EN 50128、EN 50657 和 ISO 26262。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="integrity-rtos">Integrity RTOS<a href="https://getiot.tech/news/2025-best-rtos-top20#integrity-rtos" class="hash-link" aria-label="Integrity RTOS的直接链接" title="Integrity RTOS的直接链接">​</a></h2>
+<p>Integrity RTOS 是 Green Hills Software 公司开发的一款安全、可靠的实时操作系统，它是商业操作系统，主打高安全性与可靠性。采用分区保护技术，把系统分割成不同安全区域，阻止错误蔓延，防止恶意入侵，这在航空航天、国防等不容出错的领域至关重要。</p>
+<p>Integrity RTOS 实时性能强劲，任务调度精确无误，能快速处理海量数据与复杂指令，保障关键系统稳定运转。历经多轮严苛安全认证，符合国际顶尖安全标准，为高端安全关键型应用筑牢坚实防线，当然，高昂的授权费用匹配其高端定位。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="rtems">RTEMS<a href="https://getiot.tech/news/2025-best-rtos-top20#rtems" class="hash-link" aria-label="RTEMS的直接链接" title="RTEMS的直接链接">​</a></h2>
+<p>RTEMS 最早是美国用于导弹控制的 RTOS，后来开源了。RTEMS 系统具有出色的实时性能，可媲美 VxWorks。其功能模块很全，包括任务管理和调度、同步与通信、虚拟文件系统、内存管理、中断管理、IO框架等，接口很丰富，支持3套 API（RTEMS、POSIX、ITRON）。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="tizenrt">TizenRT<a href="https://getiot.tech/news/2025-best-rtos-top20#tizenrt" class="hash-link" aria-label="TizenRT的直接链接" title="TizenRT的直接�链接">​</a></h2>
+<p>TizenRT 是由三星公司维护的一个轻量级实时操作系统（RTOS）平台，专门针对低功耗和低端物联网设备设计。该项目的目的是简化物联网开发过程，并提供强大的功能集以支持各种硬件平台。</p>
+<p>和小米 OpenVela 一样，TizenRT 也是一个基于 NuttX 内核的项目。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="参考">参考<a href="https://getiot.tech/news/2025-best-rtos-top20#%E5%8F%82%E8%80%83" class="hash-link" aria-label="参考的直接链接" title="参考的直接链接">​</a></h2>
+<ul>
+<li><a href="https://sourceforge.net/software/real-time-operating-systems-rtos/" target="_blank" rel="noopener noreferrer">Best Real-Time Operating Systems (RTOS) - sourceforge.net</a></li>
+</ul>]]></content:encoded>
+            <category>行业</category>
+            <category>RTOS</category>
+        </item>
+        <item>
+            <title><![CDATA[2024年中国开源先锋 33 人名单公布]]></title>
+            <link>https://getiot.tech/news/2024-opensource-pioneer-top33-in-china</link>
+            <guid>https://getiot.tech/news/2024-opensource-pioneer-top33-in-china</guid>
+            <pubDate>Fri, 27 Dec 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[“中国开源先锋 33 人之心尖上的开源人物”是 SegmentFault 思否团队联合开源社推出的一项年度评选活动，评选结果依托上千万开发者用户数据分析，及各科技企业和个人在国内技术领域的行为、影响力指标。目的是向杰出的开源贡献者致敬，激励创新的开源后来者，进一步激发社区活力。]]></description>
+            <content:encoded><![CDATA[<p>“中国开源先锋 33 人之心尖上的开源人物”是 SegmentFault 思否团队联合开源社推出的一项年度评选活动，评选结果依托上千万开发者用户数据分析，及各科技企业和个人在国内技术领域的行为、影响力指标。目的是向杰出的开源贡献者致敬，激励创新的开源后来者，进一步激发社区活力。</p>
+<p>这份榜单重点关注开源项目、开源治理、开源布道、开源商业、开源教育等领域，因此参与评选的不仅限于贡献代码的开发者，像开源项目发起人、开源布道师、开源治理的先锋人物、关注开源的投资人等对推动开源生态发展有帮助的人都是榜单的目标对象。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="开源先锋">开源先锋<a href="https://getiot.tech/news/2024-opensource-pioneer-top33-in-china#%E5%BC%80%E6%BA%90%E5%85%88%E9%94%8B" class="hash-link" aria-label="开源先锋的直接链接" title="开源先锋的直接链接">​</a></h2>
+<p><strong>1、DIYgod</strong></p>
+<ul>
+<li><a href="https://github.com/DIYgod/RSSHub" target="_blank" rel="noopener noreferrer">RSSHub</a> 作者</li>
+<li><a href="https://github.com/RSSNext/Follow" target="_blank" rel="noopener noreferrer">Follow</a>、xLog 项目创始人</li>
+</ul>
+<p>推荐理由：95 后开发者 DIYgod，秉持 “写代码是热爱，写到世界充满爱” 理念，以 “让 RSS 更简单” 为使命打造 RSSHub 开源项目，在 GitHub 获超 30k 星标，有 900 多 Contributors，展现中国开源力量。</p>
+<hr>
+<p><strong>2、Miley Fu</strong></p>
+<ul>
+<li><a href="https://github.com/second-state" target="_blank" rel="noopener noreferrer">SecondState</a>，KubeCon China 2024 会议联席主席</li>
+</ul>
+<p>推荐理由：活跃在全球技术舞台的开源布道者，在亚太、欧洲、北美的技术会议上都可以看到她的身影。同时也是众多开源活动的组织者，KubeCon China 2024 的联席主席。</p>
+<hr>
+<p><strong>3、蔡威</strong></p>
+<ul>
+<li><a href="https://github.com/DaoCloud" target="_blank" rel="noopener noreferrer">DaoCloud</a> 道客云原生研发工程师</li>
+<li>云原生计算基金会全球大使</li>
+<li><a href="https://github.com/containerd/containerd" target="_blank" rel="noopener noreferrer">Containerd</a> &amp; <a href="https://github.com/clusterpedia-io/clusterpedia" target="_blank" rel="noopener noreferrer">ClusterPedia</a> 项目维护者</li>
+</ul>
+<p>推荐理由：活跃的云原生布道者，KubeCon 演讲嘉宾和评审委员会成员，多次在全球大会上分享前沿技术，在国内多个城市组织了多长 KCD 云原生活动，影响力广泛。同时也是多个 CNCF 开源项目的长期贡献者。</p>
+<hr>
+<p><strong>4、陈阳</strong></p>
+<ul>
+<li>复旦大学计算机科学技术学院教授</li>
+<li>开源软件 <a href="https://github.com/easy-graph/Easy-Graph" target="_blank" rel="noopener noreferrer">EasyGraph</a> 创始人 / 负责人</li>
+<li>上海开源信息技术协会理事 / 大数据专委会主任</li>
+</ul>
+<p>推荐理由：专注开源信息技术，成果显著，他设计的开源工具 EasyGraph（PyPI 下载近 60 万次，论文发表于 Patterns），他系统研究开源大数据中的开发者行为，获学界关注。</p>
+<hr>
+<p><strong>5、段少婷</strong></p>
+<ul>
+<li><a href="https://github.com/oceanbase/oceanbase" target="_blank" rel="noopener noreferrer">OceanBase</a> 开源社区负责人</li>
+</ul>
+<p>推荐理由：心系青少年与高校学生开发者生态，投身开源技术、生态建设与社区治理，热忱不减。多次亮相各大开源会议，凭专业引领开源数据库话题研讨，积极布道 OceanBase 开源技术和社区。</p>
+<hr>
+<p><strong>6、范晶晶</strong></p>
+<ul>
+<li><a href="https://github.com/datawhalechina" target="_blank" rel="noopener noreferrer">Datawhale</a> 创始人</li>
+</ul>
+<p>推荐理由：作为学习者社群的创始人，范晶晶带领 Datawhale 以开源的方式推动数据科学与 AI 人才培养，开源了 51 门学习教程、出版了系列图书，聚合了一群有开源精神和探索精神的团队成员。</p>
+<hr>
+<p><strong>7、胡捷</strong></p>
+<ul>
+<li>中兴通信开源战略总监</li>
+</ul>
+<p>推荐理由：通信行业的开源老兵，活跃在国内外开源社区，积极探索 OSPO 最佳实践。</p>
+<hr>
+<p><strong>8、俊哲</strong></p>
+<ul>
+<li>中国信息通信研究院云计算与大数据研究所开源高级业务主管</li>
+<li>“可信开源合规计划”社区发起人 / 负责人</li>
+</ul>
+<p>推荐理由：日拱一卒，笃志不倦。深入开源合规、开源治理领域研究，牵头编写开源治理成熟度模型标准，信通院《开源合规指南》、《开源大模型应用指南》研究报告。</p>
+<hr>
+<p><strong>9、赖安妮</strong></p>
+<ul>
+<li><a href="https://www.futurewei.com/" target="_blank" rel="noopener noreferrer">Futurewei</a> 开源运营和营销主管</li>
+<li>Linux 基金会 (LF) AI &amp; Data 基金会董事</li>
+<li>开源社顾问委员会顾问委员</li>
+</ul>
+<p>推荐理由：过去 15 年，在多个开源基金会和组织参与贡献，包括 CNCF、OCI、LF Edge 和 OpenStack 基金会等。目前参与贡献重点为开源人工智能战略、许可和流程。</p>
+<hr>
+<p><strong>10、李剑峰</strong></p>
+<ul>
+<li><a href="https://gitee.com/openkylin" target="_blank" rel="noopener noreferrer">openKylin</a> 社区技术委员会委员</li>
+<li>麒麟软件终端研发技术专家</li>
+</ul>
+<p>推荐理由：openKylin 社区的版本研发负责人，长期从事 Linux 桌面相关的技术研发和推广，凭借多年的社区贡献成为 Ubuntu Developer，Debian Maintainer，是开源社区的中坚力量。</p>
+<hr>
+<p><strong>11、李明康</strong></p>
+<ul>
+<li>开放原子开源基金会教培顾问</li>
+<li>开源社理事</li>
+<li>CCF 开源发展委员会执行委员</li>
+</ul>
+<p>推荐理由：在多个开源社区中贡献，通过组织开源活动、发表演讲，和撰写博客写作积极推动开源教育与跨社区合作。</p>
+<hr>
+<p><strong>12、连林江</strong></p>
+<ul>
+<li>飞轮科技 COO &amp; 联合创始人</li>
+<li><a href="https://github.com/apache/doris" target="_blank" rel="noopener noreferrer">Apache Doris</a> 开源项目商业支持者</li>
+</ul>
+<p>推荐理由：作为开源商业先锋，带领飞轮科技助力 Apache Doris 在核心功能研发、社区运营推广、用户支持维护等多个方面给予了强有力的支持，推动 Apache Doris 成为大数据领域最为活跃的开源项目之一。</p>
+<hr>
+<p><strong>13、梁尧</strong></p>
+<ul>
+<li>开源社 2024 年度副理事长</li>
+<li><a href="https://opensdv.org/" target="_blank" rel="noopener noreferrer">OpenSDV</a> 汽车软件开源联盟生态运营副总监</li>
+</ul>
+<p>推荐理由：长期致力于推动开放式协作与创新，在开源硬件、开源公益、开源治理等领域持续贡献，是坚持不懈、脚踏实地推动中国开源发展的无名先锋。</p>
+<hr>
+<p><strong>14、林清山</strong></p>
+<ul>
+<li>阿里云智能集团资深技术专家，阿里云消息产品线负责人</li>
+<li><a href="https://github.com/apache/rocketmq" target="_blank" rel="noopener noreferrer">Apache RocketMQ</a> 联合创始人 &amp; PMC 成员</li>
+<li>Apache RocketMQ 中文社区创始人</li>
+</ul>
+<p>推荐理由：在技术层面推动了 Apache RocketMQ 的架构演进与场景拓展，在社区建设与人才培育方面积极参与社区布道，为 Apache RocketMQ 社区的持续发展注入了强大的动力。</p>
+<hr>
+<p><strong>15、栾小凡</strong></p>
+<ul>
+<li><a href="https://zilliz.com.cn/" target="_blank" rel="noopener noreferrer">Zilliz</a> 合伙人 &amp; 研发 VP</li>
+<li><a href="https://github.com/milvus-io/milvus" target="_blank" rel="noopener noreferrer">milvus</a> 开源项目的主席</li>
+<li>LF AI &amp; Data 基金会技术咨询委员会成员</li>
+</ul>
+<p>推荐理由：作为 Zilliz 合伙人和技术总监、LF AI &amp; Data 基金会技术咨询委员会成员，栾小凡拥有中美顶尖高校背景与科技公司经验。在他带领下，Milvus 已成为万星项目，获 2000 多家企业应用于多场景。</p>
+<hr>
+<p><strong>16、罗杨</strong></p>
+<ul>
+<li>北京大学助理研究员</li>
+<li>中国计算机学会（CCF）开源发展委员会执行委员</li>
+<li><a href="https://github.com/casbin/casbin" target="_blank" rel="noopener noreferrer">Casbin</a> 开源社区 PMC 主席</li>
+</ul>
+<p>推荐理由：罗杨专注软件与系统安全关键技术研究，其提出的 Casbin 框架在同类开源项目中领先。他作为多场开源赛事组织者、布道者，推动开源与教育融合，凭创新实践获多个国内外顶尖奖项。</p>
+<hr>
+<p><strong>17、彭博</strong></p>
+<ul>
+<li><a href="https://github.com/BlinkDL/RWKV-LM" target="_blank" rel="noopener noreferrer">RWKV</a> 创始人</li>
+</ul>
+<p>推荐理由：一位 16 岁考入香港大学物理系的天才少年，经历了对冲基金量化交易和创业制造智能硬件的洗礼后，如今以 RWKV 模型开发者的身份在 AI 领域崭露头角。</p>
+<hr>
+<p><strong>18、苏锐</strong></p>
+<ul>
+<li><a href="https://github.com/juicedata" target="_blank" rel="noopener noreferrer">Juicedata</a> 合伙人</li>
+</ul>
+<p>推荐理由：作为 Juicedata 的 1 号成员，苏锐在 JuiceFS 开源项目从无到有的过程中扮演了关键角色，同时，他在探索开源项目商业化方面也取得了不俗的成绩。</p>
+<hr>
+<p><strong>19、王铁震</strong></p>
+<ul>
+<li><a href="https://huggingface.co/" target="_blank" rel="noopener noreferrer">Hugging Face</a> 工程师</li>
+</ul>
+<p>推荐理由：兼具实干与梦想追求的工程师，坚信开源连接全球，让 AI 益处普惠大众，推动了多位开源模型从业者成关键意见领袖，助力社区成长。</p>
+<hr>
+<p><strong>20、吴承霖</strong></p>
+<ul>
+<li><a href="https://metadl.com/" target="_blank" rel="noopener noreferrer">DeepWisdom</a> 创始人 &amp; CEO</li>
+<li><a href="https://github.com/geekan/MetaGPT" target="_blank" rel="noopener noreferrer">MetaGPT</a> 项目作者</li>
+</ul>
+<p>推荐理由：曾是腾讯、华为等大厂最年轻的高级研究员/技术专家，发表多篇顶会论文，在顶级竞赛中获得世界冠军。其创建的 MetaGPT 等多个开源项目多次占据 GitHub 热榜世界第一。</p>
+<hr>
+<p><strong>21、吴峰光</strong></p>
+<ul>
+<li><a href="https://www.openeuler.org/" target="_blank" rel="noopener noreferrer">openEuler</a> 社区技术委员会委员</li>
+</ul>
+<p>推荐理由：从 2005 年至今，吴峰光投身于开源已 17 年。作为核心的 Linux 内核代码贡献者，他有独立维护的代码树，可以直接向 Linus 提交补丁，常年受邀参加 Kernel Summit，全球达此成就者不过百人。</p>
+<hr>
+<p><strong>22、熊谱翔</strong></p>
+<ul>
+<li><a href="https://www.rt-thread.org/" target="_blank" rel="noopener noreferrer">RT-Thread</a> 创始人 &amp; CEO</li>
+</ul>
+<p>推荐理由：十余年如一日地推进中国嵌入式开源软件，开源了 RT-Thread 内核以及周边的核心组件，并搭建国内最大的嵌入式软件生态。</p>
+<hr>
+<p><strong>23、徐丹青</strong></p>
+<ul>
+<li><a href="https://github.com/bytebase/bytebase" target="_blank" rel="noopener noreferrer">Bytebase</a> 联合创始人 &amp; CTO</li>
+</ul>
+<p>推荐理由：曾在 Google 硅谷总部任主任工程师，两获谷歌最高工程奖，参与并带领谷歌云数据库及云服务基础设施相关研发工作，于 2022 年联合发起 Bytebase。</p>
+<hr>
+<p><strong>24、徐俊杰</strong></p>
+<ul>
+<li><a href="https://github.com/DaoCloud" target="_blank" rel="noopener noreferrer">DaoCloud</a> 道客开源团队负责人</li>
+<li>KubeCon China 2024 会议联席主席</li>
+</ul>
+<p>推荐理由：亚太首位进入 Kubernetes 指导委员会的成员，KubeCon China 2024 大会联席主席，活跃的云原生开源布道者，DaoCloud 开源团队负责人。</p>
+<hr>
+<p><strong>25、徐鹏飞</strong></p>
+<ul>
+<li><a href="https://github.com/kcl-lang/kcl" target="_blank" rel="noopener noreferrer">CNCF KCL</a> Owner</li>
+</ul>
+<p>推荐理由：编程语言、编译器、开发者工具、云原生技术和开源爱好者。CNCF 基金会 KCL 语言项目 Owner，KusionStack、KubeVela、Helmfile 等开源项目贡献者。</p>
+<hr>
+<p><strong>26、薛植元</strong></p>
+<ul>
+<li>上海安势信息技术有限公司创始人 &amp; CEO</li>
+<li>开放原子 DevOps 组长</li>
+</ul>
+<p>推荐理由：薛植元带领一众来自国内外顶尖企业的技术专家打造了一系列软件供应链安全治理工具，身体力行的将实践经验和先进理念融入到国内开源标准的制定中。</p>
+<hr>
+<p><strong>27、杨朝坤</strong></p>
+<ul>
+<li>蚂蚁集团技术专家</li>
+<li><a href="https://github.com/apache/fury" target="_blank" rel="noopener noreferrer">Apache Fury</a> 创始人</li>
+</ul>
+<p>推荐理由：杨朝坤对开源技术有着极致的追求和热爱，Apache Fury 序列化框架是其开源技术的结晶，在海内外得到了广泛的应用，为大量系统降低了成本提升效率。</p>
+<hr>
+<p><strong>28、杨轩</strong></p>
+<ul>
+<li>Linux Foundation APAC 副总裁</li>
+</ul>
+<p>推荐理由：Linux 基金会亚太区副总裁，有超 20 年软件行业经验，现负责亚太区开源生态发展，在多领域经验丰富，涵盖企业开源战略、AI 应用等诸多方面，是积极的开源基金会布道者。</p>
+<hr>
+<p><strong>29、杨勇</strong></p>
+<ul>
+<li>阿里云基础软件部资深技术总监</li>
+<li>龙蜥操作系统开源社区技术委员会主席</li>
+</ul>
+<p>推荐理由：担任龙蜥操作系统开源社区技术委员会主席期间，主持制定了龙蜥社区长期发展的技术路线，同时推动了龙蜥、欧拉、OpenCloudOS、 OpenKylin、Deepin 五大社区共同发布开源生态发展合作倡议。</p>
+<hr>
+<p><strong>30、杨振涛</strong></p>
+<ul>
+<li>vivo 研发总监、互联网 OSPO 负责人</li>
+<li>LFAPAC Evangelist</li>
+<li><a href="https://github.com/todogroup" target="_blank" rel="noopener noreferrer">TODO Group</a> 长期贡献者</li>
+<li><a href="https://pecommunity.cn/" target="_blank" rel="noopener noreferrer">PECommunity 平台工程社区</a> 发起人</li>
+</ul>
+<p>推荐理由：无论是 LFAPAC 的开源布道者，还是作为 vivo 互联网的 OSPO 负责人，抑或是技术博主，都在为倡导开源技术、推广开源文化做出突出贡献。</p>
+<hr>
+<p><strong>31、伊洪</strong></p>
+<ul>
+<li><a href="https://github.com/yihong0618/running_page" target="_blank" rel="noopener noreferrer">Running Page</a> 项目作者</li>
+</ul>
+<p>推荐理由：坚定的开源爱好者，通过开源自己的跑步数据将开源理念融入生活方式，他开发的 <a href="https://github.com/yihong0618/running_page" target="_blank" rel="noopener noreferrer">running_page</a> 和 <a href="https://github.com/yihong0618/xiaogpt" target="_blank" rel="noopener noreferrer">xiaogpt</a> 等项目多次登上 GitHub Trending。</p>
+<hr>
+<p><strong>32、张路宇</strong></p>
+<ul>
+<li>Dify.AI 创始人 &amp; CEO</li>
+</ul>
+<p>推荐理由：12 岁做个人站长，2018 年创办飞蛾开启创业，2023 年创办 Dify，目前 Dify.AI 在 GitHub 获超 52,000 Stars，是全球增速最快的开源项目之一，云版本已支持数十万个 AI 驱动的创新应用。</p>
+<hr>
+<p><strong>33、赵云虎</strong></p>
+<ul>
+<li>北京大成（上海）律师事务所合伙人</li>
+</ul>
+<p>推荐理由：2023 ALB CHINA 客户首选律师，多起案件入选省级十大知识产权典型案例，发布《自由和开源软件法律报告（中国）》。同时，他也在木兰开源社区、开源社、天工开物开源基金会等多个开源组织活跃，积极布道开源治理知识与实践。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="参考">参考<a href="https://getiot.tech/news/2024-opensource-pioneer-top33-in-china#%E5%8F%82%E8%80%83" class="hash-link" aria-label="参考的直接链接" title="参考的直接链接">​</a></h2>
+<ul>
+<li><a href="https://mp.weixin.qq.com/s/pcF0UC4044UOeEDBXZ-ahA" target="_blank" rel="noopener noreferrer">2024 中国开源先锋 33 人之心尖上的开源人物 - 开源社</a></li>
+</ul>]]></content:encoded>
+            <category>行业</category>
+            <category>开源</category>
+        </item>
+        <item>
+            <title><![CDATA[2024年中国互联网综合实力 100 强企业]]></title>
+            <link>https://getiot.tech/news/2024-top-100-internet-companies-in-china</link>
+            <guid>https://getiot.tech/news/2024-top-100-internet-companies-in-china</guid>
+            <pubDate>Fri, 20 Dec 2024 19:10:09 GMT</pubDate>
+            <description><![CDATA[10月17日，中国互联网协会在厦门举办《中国互联网企业综合实力指数（2024）》发布会，中国互联网协会副秘书长裴玮在会上正式发布了《中国互联网企业综合实力指数（2024）》报告。与此同时，也发布了2024年中国互联网成长型前二十家企业和2024年中国网络安全前二十家企业名单。]]></description>
+            <content:encoded><![CDATA[<p>10月17日，中国互联网协会在厦门举办《中国互联网企业综合实力指数（2024）》发布会，中国互联网协会副秘书长裴玮在会上正式发布了《中国互联网企业综合实力指数（2024）》报告。与此同时，也发布了2024年中国互联网成长型前二十家企业和2024年中国网络安全前二十家企业名单。</p>
+<p>2024年中国互联网综合实力企业呈现如下特征：</p>
+<ol>
+<li>收入利润实现双增</li>
+<li>研发投入趋于收紧</li>
+<li>财务风险防控良好</li>
+<li>文娱企业占比最高</li>
+<li>社会责任披露加强</li>
+<li>出海动能加快培育</li>
+<li>市值估值降幅收窄</li>
+<li>投资规模低位徘徊</li>
+</ol>
+<p><strong>表：2024中国互联网综合实力前百家企业</strong></p>
+<table><thead><tr><th style="text-align:center">序号</th><th style="text-align:center">企业名称</th><th style="text-align:center">主要业务和品牌</th><th style="text-align:center">所属地</th></tr></thead><tbody><tr><td style="text-align:center">1</td><td style="text-align:center">上海寻梦信息技术有限公司</td><td style="text-align:center">拼多多、多多买菜、Temu</td><td style="text-align:center">上海市</td></tr><tr><td style="text-align:center">2</td><td style="text-align:center">北京抖音信息服务有限公司</td><td style="text-align:center">抖音、今日头条、西瓜视频</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">3</td><td style="text-align:center">蚂蚁科技集团股份有限公司</td><td style="text-align:center">支付宝、蚂蚁链、OceanBase</td><td style="text-align:center">浙江省</td></tr><tr><td style="text-align:center">4</td><td style="text-align:center">淘天有限公司</td><td style="text-align:center">淘宝、天猫</td><td style="text-align:center">浙江省</td></tr><tr><td style="text-align:center">5</td><td style="text-align:center">深圳市腾讯计算机系统有限公司</td><td style="text-align:center">微信、QQ、腾讯云</td><td style="text-align:center">广东省</td></tr><tr><td style="text-align:center">6</td><td style="text-align:center">百度公司</td><td style="text-align:center">百度搜索、百度智能云、文心一言</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">7</td><td style="text-align:center">北京快手科技有限公司</td><td style="text-align:center">快手、快手极速版、AcFun（A站）</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">8</td><td style="text-align:center">美团公司</td><td style="text-align:center">美团、大众点评、美团外卖</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">9</td><td style="text-align:center">京东集团</td><td style="text-align:center">京东、京东物流、京东科技</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">10</td><td style="text-align:center">北京小桔科技有限公司</td><td style="text-align:center">滴滴出行、小桔能源、滴滴出行国际版</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">11</td><td style="text-align:center">携程集团</td><td style="text-align:center">携程旅行、Trip.com、天巡</td><td style="text-align:center">上海市</td></tr><tr><td style="text-align:center">12</td><td style="text-align:center">小米集团</td><td style="text-align:center">小米、澎湃OS、Redmi</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">13</td><td style="text-align:center">网易公司</td><td style="text-align:center">网易游戏、网易有道、网易新闻</td><td style="text-align:center">浙江省</td></tr><tr><td style="text-align:center">14</td><td style="text-align:center">腾讯音乐娱乐集团</td><td style="text-align:center">QQ音乐、酷狗音乐、酷我音乐</td><td style="text-align:center">广东省</td></tr><tr><td style="text-align:center">15</td><td style="text-align:center">贝壳集团</td><td style="text-align:center">贝壳找房、链家、圣都整装</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">16</td><td style="text-align:center">看准科技有限公司</td><td style="text-align:center">BOSS直聘、店长直聘、看准网</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">17</td><td style="text-align:center">北京微梦创科网络技术有限公司</td><td style="text-align:center">微博</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">18</td><td style="text-align:center">搜狐公司</td><td style="text-align:center">搜狐媒体、搜狐视频、畅游游戏</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">19</td><td style="text-align:center">芒果超媒股份有限公司</td><td style="text-align:center">芒果TV、小芒电商、金鹰卡通</td><td style="text-align:center">湖南省</td></tr><tr><td style="text-align:center">20</td><td style="text-align:center">哔哩哔哩股份有限公司</td><td style="text-align:center">哔哩哔哩弹幕网</td><td style="text-align:center">上海市</td></tr><tr><td style="text-align:center">21</td><td style="text-align:center">上海识装信息科技有限公司</td><td style="text-align:center">得物</td><td style="text-align:center">上海市</td></tr><tr><td style="text-align:center">22</td><td style="text-align:center">三六零安全科技股份有限公司</td><td style="text-align:center">360安全卫士、360手机卫士、360安全浏览器</td><td style="text-align:center">天津市</td></tr><tr><td style="text-align:center">23</td><td style="text-align:center">北京爱奇艺科技有限公司</td><td style="text-align:center">爱奇艺、爱奇艺奇巴布、爱奇艺随刻</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">24</td><td style="text-align:center">深圳乐信控股有限公司</td><td style="text-align:center">分期乐、乐花卡、买吖</td><td style="text-align:center">广东省</td></tr><tr><td style="text-align:center">25</td><td style="text-align:center">北京车之家信息技术有限公司</td><td style="text-align:center">汽车之家</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">26</td><td style="text-align:center">汇通达网络股份有限公司</td><td style="text-align:center">千橙OS系列产品</td><td style="text-align:center">江苏省</td></tr><tr><td style="text-align:center">27</td><td style="text-align:center">东方财富信息股份有限公司</td><td style="text-align:center">东方财富、东方财富证券、天天基金</td><td style="text-align:center">上海市</td></tr><tr><td style="text-align:center">28</td><td style="text-align:center">浙江世纪华通集团股份有限公司</td><td style="text-align:center">盛趣游戏、点点互动、天游</td><td style="text-align:center">浙江省</td></tr><tr><td style="text-align:center">29</td><td style="text-align:center">三七互娱网络科技集团股份有限公司</td><td style="text-align:center">三七互娱</td><td style="text-align:center">安徽省</td></tr><tr><td style="text-align:center">30</td><td style="text-align:center">深圳依时货拉拉科技有限公司</td><td style="text-align:center">货拉拉</td><td style="text-align:center">广东省</td></tr><tr><td style="text-align:center">31</td><td style="text-align:center">同程旅行控股有限公司</td><td style="text-align:center">同程旅行、艺龙网</td><td style="text-align:center">江苏省</td></tr><tr><td style="text-align:center">32</td><td style="text-align:center">金蝶软件（中国）有限公司</td><td style="text-align:center">金蝶云·苍穹、金蝶云·星瀚、金蝶云·星空</td><td style="text-align:center">广东省</td></tr><tr><td style="text-align:center">33</td><td style="text-align:center">好未来教育科技集团</td><td style="text-align:center">学而思、学而思学习机、学而思九章大模型</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">34</td><td style="text-align:center">美图公司</td><td style="text-align:center">美图秀秀、美颜相机、美图设计室</td><td style="text-align:center">福建省</td></tr><tr><td style="text-align:center">35</td><td style="text-align:center">巨人网络集团股份有限公司</td><td style="text-align:center">征途系列游戏、球球大作战、太空行动</td><td style="text-align:center">上海市</td></tr><tr><td style="text-align:center">36</td><td style="text-align:center">北京趣拿信息技术有限公司</td><td style="text-align:center">去哪儿网、去哪儿旅行</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">37</td><td style="text-align:center">唯品会（中国）有限公司</td><td style="text-align:center">唯品会</td><td style="text-align:center">广东省</td></tr><tr><td style="text-align:center">38</td><td style="text-align:center">上海钢银电子商务股份有限公司</td><td style="text-align:center">钢银电商、钢银数据、钢银云SaaS</td><td style="text-align:center">上海市</td></tr><tr><td style="text-align:center">39</td><td style="text-align:center">上海阑途信息技术有限公司</td><td style="text-align:center">途虎养车</td><td style="text-align:center">上海市</td></tr><tr><td style="text-align:center">40</td><td style="text-align:center">北京网聘信息技术有限公司</td><td style="text-align:center">智联招聘</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">41</td><td style="text-align:center">马上消费金融股份有限公司</td><td style="text-align:center">安逸花、马上金融</td><td style="text-align:center">重庆市</td></tr><tr><td style="text-align:center">42</td><td style="text-align:center">福建网龙计算机网络信息技术有限公司</td><td style="text-align:center">魔域、征服、英魂之刃</td><td style="text-align:center">福建省</td></tr><tr><td style="text-align:center">43</td><td style="text-align:center">拉卡拉支付股份有限公司</td><td style="text-align:center">拉卡拉</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">44</td><td style="text-align:center">央视国际网络有限公司</td><td style="text-align:center">中国互联网电视、CCTV手机电视、央视网</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">45</td><td style="text-align:center">恺英网络股份有限公司</td><td style="text-align:center">天使之战、蓝月传奇、XY.com45游戏平台</td><td style="text-align:center">上海市</td></tr><tr><td style="text-align:center">46</td><td style="text-align:center">四三九九网络股份有限公司</td><td style="text-align:center">4399、4399小游戏、4399休闲娱乐平台</td><td style="text-align:center">福建省</td></tr><tr><td style="text-align:center">47</td><td style="text-align:center">新华网股份有限公司</td><td style="text-align:center">学习进行时、思客会、溯源中国</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">48</td><td style="text-align:center">网宿科技股份有限公司</td><td style="text-align:center">网宿科技、网宿</td><td style="text-align:center">上海市</td></tr><tr><td style="text-align:center">49</td><td style="text-align:center">汇量科技集团</td><td style="text-align:center">Mintegral、GameAnalytics、Nativex</td><td style="text-align:center">广东省</td></tr><tr><td style="text-align:center">50</td><td style="text-align:center">联动优势科技有限公司</td><td style="text-align:center">联动信息、联动支付、联动数科</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">51</td><td style="text-align:center">上海喜马拉雅科技有限公司</td><td style="text-align:center">喜马拉雅、喜马拉雅儿童、喜马拉雅车载</td><td style="text-align:center">上海市</td></tr><tr><td style="text-align:center">52</td><td style="text-align:center">武汉百捷集团有限公司</td><td style="text-align:center">百度推广</td><td style="text-align:center">湖北省</td></tr><tr><td style="text-align:center">53</td><td style="text-align:center">厦门吉比特网络技术股份有限公司</td><td style="text-align:center">问道、问道手游、一念逍遥</td><td style="text-align:center">福建省</td></tr><tr><td style="text-align:center">54</td><td style="text-align:center">昆仑万维科技股份有限公司</td><td style="text-align:center">天工App、Opera、圣境之塔</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">55</td><td style="text-align:center">竞技世界（北京）网络技术有限公司</td><td style="text-align:center">竞技世界</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">56</td><td style="text-align:center">北京点众科技股份有限公司</td><td style="text-align:center">河马剧场、点众阅读、DramaBox</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">57</td><td style="text-align:center">北京光环新网科技股份有限公司</td><td style="text-align:center">光环新网、中金云网、光环云</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">58</td><td style="text-align:center">北京蜜莱坞网络科技有限公司</td><td style="text-align:center">映客直播APP、积目APP、超级喜欢APP</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">59</td><td style="text-align:center">福建博思软件股份有限公司</td><td style="text-align:center">财政电子票据管理平台、智慧财政财务一体化管理平台、数字采购综合管理服务平台</td><td style="text-align:center">福建省</td></tr><tr><td style="text-align:center">60</td><td style="text-align:center">同道猎聘集团</td><td style="text-align:center">猎聘、多面、薪班班</td><td style="text-align:center">天津市</td></tr><tr><td style="text-align:center">61</td><td style="text-align:center">广州虎牙信息科技有限公司</td><td style="text-align:center">虎牙直播、Nimo</td><td style="text-align:center">广东省</td></tr><tr><td style="text-align:center">62</td><td style="text-align:center">汇付天下有限公司</td><td style="text-align:center">斗拱、汇来米、玲珑塔</td><td style="text-align:center">上海市</td></tr><tr><td style="text-align:center">63</td><td style="text-align:center">焦点科技股份有限公司</td><td style="text-align:center">中国制造网、新一站保险网、Doba平台</td><td style="text-align:center">江苏省</td></tr><tr><td style="text-align:center">64</td><td style="text-align:center">贵阳朗玛信息技术股份有限公司</td><td style="text-align:center">39互联网医院、39健康网、朗玛移动</td><td style="text-align:center">贵州省</td></tr><tr><td style="text-align:center">65</td><td style="text-align:center">世纪互联集团股份有限公司</td><td style="text-align:center">世纪互联、世纪互联蓝云、第一线</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">66</td><td style="text-align:center">深圳市梦网科技发展有限公司</td><td style="text-align:center">云通信、5G阅信、国际通信</td><td style="text-align:center">广东省</td></tr><tr><td style="text-align:center">67</td><td style="text-align:center">宝尊集团</td><td style="text-align:center">苹果、特斯拉、迪奥</td><td style="text-align:center">上海市</td></tr><tr><td style="text-align:center">68</td><td style="text-align:center">百融云创科技股份有限公司</td><td style="text-align:center">百融云创</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">69</td><td style="text-align:center">海看网络科技（山东）股份有限公司</td><td style="text-align:center">海看IPTV</td><td style="text-align:center">山东省</td></tr><tr><td style="text-align:center">70</td><td style="text-align:center">东方明珠新媒体股份有限公司</td><td style="text-align:center">百视通、东方有线、东方购物</td><td style="text-align:center">上海市</td></tr><tr><td style="text-align:center">71</td><td style="text-align:center">企查查科技股份有限公司</td><td style="text-align:center">企查查、企查查专业版</td><td style="text-align:center">江苏省</td></tr><tr><td style="text-align:center">72</td><td style="text-align:center">江苏天马网络科技集团</td><td style="text-align:center">幸运叶子、天马运动、茵特体育</td><td style="text-align:center">江苏省</td></tr><tr><td style="text-align:center">73</td><td style="text-align:center">江苏瑞祥科技集团有限公司</td><td style="text-align:center">瑞祥全球购、瑞祥福鲤圈</td><td style="text-align:center">江苏省</td></tr><tr><td style="text-align:center">74</td><td style="text-align:center">武汉斗鱼鱼乐网络科技有限公司</td><td style="text-align:center">斗鱼直播</td><td style="text-align:center">湖北省</td></tr><tr><td style="text-align:center">75</td><td style="text-align:center">深圳市迅雷网络技术有限公司</td><td style="text-align:center">迅雷、迅雷云盘、迅雷链</td><td style="text-align:center">广东省</td></tr><tr><td style="text-align:center">76</td><td style="text-align:center">北京值得买科技股份有限公司</td><td style="text-align:center">什么值得买、星罗、有助</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">77</td><td style="text-align:center">在线途游（北京）科技有限公司</td><td style="text-align:center">捕鱼大作战、途游斗地主、次神光之觉醒</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">78</td><td style="text-align:center">北京猿力科技有限公司</td><td style="text-align:center">飞象星球、斑马、猿编程</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">79</td><td style="text-align:center">威胜信息技术股份有限公司</td><td style="text-align:center">威胜信息、WILLFAR</td><td style="text-align:center">湖南省</td></tr><tr><td style="text-align:center">80</td><td style="text-align:center">上海壹佰米网络科技有限公司</td><td style="text-align:center">叮咚买菜</td><td style="text-align:center">上海市</td></tr><tr><td style="text-align:center">81</td><td style="text-align:center">钛动科技集团</td><td style="text-align:center">Tec-Do、沃钛、WHATECH</td><td style="text-align:center">广东省</td></tr><tr><td style="text-align:center">82</td><td style="text-align:center">易车公司</td><td style="text-align:center">易车App、易车汽车报价、易车伙伴</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">83</td><td style="text-align:center">中旭未来公司</td><td style="text-align:center">贪玩游戏</td><td style="text-align:center">江西省</td></tr><tr><td style="text-align:center">84</td><td style="text-align:center">湖北盛天网络技术股份有限公司</td><td style="text-align:center">随乐游云游戏平台、易乐途数字营销平台、易乐玩游戏平台</td><td style="text-align:center">湖北省</td></tr><tr><td style="text-align:center">85</td><td style="text-align:center">广州趣丸网络科技有限公司</td><td style="text-align:center">兴趣社交、人工智能、电子竞技</td><td style="text-align:center">广东省</td></tr><tr><td style="text-align:center">86</td><td style="text-align:center">江苏零浩网络科技有限公司</td><td style="text-align:center">智通三千</td><td style="text-align:center">江苏省</td></tr><tr><td style="text-align:center">87</td><td style="text-align:center">杭州顺网科技股份有限公司</td><td style="text-align:center">网维大师、ChinaJoy、顺网算力</td><td style="text-align:center">浙江省</td></tr><tr><td style="text-align:center">88</td><td style="text-align:center">瓜子汽车服务（天津）有限公司</td><td style="text-align:center">瓜子二手车</td><td style="text-align:center">北京市</td></tr><tr><td style="text-align:center">89</td><td style="text-align:center">龙采科技集团有限责任公司</td><td style="text-align:center">龙采、资海、龙采体育</td><td style="text-align:center">黑龙江省</td></tr><tr><td style="text-align:center">90</td><td style="text-align:center">福建游龙共创网络技术有限公司</td><td style="text-align:center">19196手游平台</td><td style="text-align:center">福建省</td></tr><tr><td style="text-align:center">91</td><td style="text-align:center">南京领行科技股份有限公司</td><td style="text-align:center">T3出行</td><td style="text-align:center">江苏省</td></tr><tr><td style="text-align:center">92</td><td style="text-align:center">荔枝集团</td><td style="text-align:center">荔枝APP、荔枝播客APP</td><td style="text-align:center">广东省</td></tr><tr><td style="text-align:center">93</td><td style="text-align:center">深圳市创梦天地科技有限公司</td><td style="text-align:center">乐逗游戏</td><td style="text-align:center">广东省</td></tr><tr><td style="text-align:center">94</td><td style="text-align:center">拓维信息系统股份有限公司</td><td style="text-align:center">啪啪三国、智慧校园</td><td style="text-align:center">湖南省</td></tr><tr><td style="text-align:center">95</td><td style="text-align:center">河南中钢网科技集团股份有限公司</td><td style="text-align:center">中钢网</td><td style="text-align:center">河南省</td></tr><tr><td style="text-align:center">96</td><td style="text-align:center">厦门众联世纪股份有限公司</td><td style="text-align:center">小鸣引擎、起量符、流量果</td><td style="text-align:center">福建省</td></tr><tr><td style="text-align:center">97</td><td style="text-align:center">贵州白山云科技股份有限公司</td><td style="text-align:center">全球边缘云平台 Baishan Canvas</td><td style="text-align:center">贵州省</td></tr><tr><td style="text-align:center">98</td><td style="text-align:center">浙江金科汤姆猫文化产业股份有限公司</td><td style="text-align:center">会说话的汤姆猫家族、汤姆猫跑酷</td><td style="text-align:center">浙江省</td></tr><tr><td style="text-align:center">99</td><td style="text-align:center">广州诗悦网络科技有限公司</td><td style="text-align:center">长安幻想、闪烁之光</td><td style="text-align:center">广东省</td></tr><tr><td style="text-align:center">100</td><td style="text-align:center">武汉理工数字传播工程有限公司</td><td style="text-align:center">RAYS现代纸书、BOOKSGPT、 元宇宙图书</td><td style="text-align:center">湖北省</td></tr></tbody></table>
+<p>头部互联网企业高度集中在“北上广深杭”，其中有超过一半的企业来自北京和上海。尤其是北京，对互联网企业具有更强的吸引力。</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="参考">参考<a href="https://getiot.tech/news/2024-top-100-internet-companies-in-china#%E5%8F%82%E8%80%83" class="hash-link" aria-label="参考的直接链接" title="参考的直接链接">​</a></h2>
+<ul>
+<li><a href="https://www.isc.org.cn/article/22500319628488704.html" target="_blank" rel="noopener noreferrer">《中国互联网企业综合实力指数（2024）》报告正式发布 - 中国互联网协会</a></li>
+</ul>]]></content:encoded>
+            <category>行业</category>
+            <category>互联网</category>
+        </item>
+        <item>
+            <title><![CDATA[2024年中国物联网企业 100 强]]></title>
+            <link>https://getiot.tech/news/2024-top-100-iot-companies-in-china</link>
+            <guid>https://getiot.tech/news/2024-top-100-iot-companies-in-china</guid>
+            <pubDate>Thu, 19 Dec 2024 17:49:18 GMT</pubDate>
+            <description><![CDATA[近日，由中国社会科学院信息化研究中心、德本咨询、互联网周刊联合发布的“2024物联网企业100强”榜单揭晓。华为、联通数科、海尔智家、中兴通讯、海康威视、阿里云、小米、美的、中移物联网、腾讯云、TCL、树根互联等企业上榜。一起来看一下吧！]]></description>
+            <content:encoded><![CDATA[<p>近日，由中国社会科学院信息化研究中心、德本咨询、互联网周刊联合发布的“2024物联网企业100强”榜单揭晓。华为、联通数科、海尔智家、中兴通讯、海康威视、阿里云、小米、美的、中移物联网、腾讯云、TCL、树根互联等企业上榜。一起来看一下吧！</p>
+<table><thead><tr><th style="text-align:center">S/N</th><th style="text-align:center">企业</th><th style="text-align:center">主营业务</th><th style="text-align:center">所属地</th></tr></thead><tbody><tr><td style="text-align:center">1</td><td style="text-align:center">华为</td><td style="text-align:center">物联网基础设施、云服务、AI智能</td><td style="text-align:center">广东深圳</td></tr><tr><td style="text-align:center">2</td><td style="text-align:center">联通数科</td><td style="text-align:center">云计算、智慧城市</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">3</td><td style="text-align:center">海尔智家</td><td style="text-align:center">家电、智能家居</td><td style="text-align:center">山东青岛</td></tr><tr><td style="text-align:center">4</td><td style="text-align:center">中兴通讯</td><td style="text-align:center">运营商网络、终端、电信</td><td style="text-align:center">广东深圳</td></tr><tr><td style="text-align:center">5</td><td style="text-align:center">海康威视</td><td style="text-align:center">安防、视频监控</td><td style="text-align:center">浙江杭州</td></tr><tr><td style="text-align:center">6</td><td style="text-align:center">阿里云</td><td style="text-align:center">物联网平台、云计算、人工智能</td><td style="text-align:center">浙江杭州</td></tr><tr><td style="text-align:center">7</td><td style="text-align:center">京东方</td><td style="text-align:center">半导体显示、传感器及解决方案</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">8</td><td style="text-align:center">科大讯飞</td><td style="text-align:center">智能语音、人工智能</td><td style="text-align:center">安徽合肥</td></tr><tr><td style="text-align:center">9</td><td style="text-align:center">软通动力</td><td style="text-align:center">IT 服务、系统集成、物联网云平台</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">10</td><td style="text-align:center">用友</td><td style="text-align:center">管理软件、ERP软件、工业物联网</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">11</td><td style="text-align:center">新华三</td><td style="text-align:center">数字化解决方案、边缘计算</td><td style="text-align:center">浙江杭州</td></tr><tr><td style="text-align:center">12</td><td style="text-align:center">百度</td><td style="text-align:center">物联网基础设施、云服务</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">13</td><td style="text-align:center">京东微联</td><td style="text-align:center">中国物联网与智能硬件</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">14</td><td style="text-align:center">大华股份</td><td style="text-align:center">安防、视频监控</td><td style="text-align:center">浙江杭州</td></tr><tr><td style="text-align:center">15</td><td style="text-align:center">中软国际</td><td style="text-align:center">IT 服务、物联网解决方案</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">16</td><td style="text-align:center">广联达</td><td style="text-align:center">建筑业数字化解决方案</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">17</td><td style="text-align:center">东软集团</td><td style="text-align:center">IT 解决方案、物联网连接管理平台</td><td style="text-align:center">辽宁沈阳</td></tr><tr><td style="text-align:center">18</td><td style="text-align:center">小米</td><td style="text-align:center">智能家居、健康可穿戴、出行车载</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">19</td><td style="text-align:center">浩鲸科技</td><td style="text-align:center">数据智能服务</td><td style="text-align:center">江苏南京</td></tr><tr><td style="text-align:center">20</td><td style="text-align:center">美的</td><td style="text-align:center">家电、智能家居</td><td style="text-align:center">广东佛山</td></tr><tr><td style="text-align:center">21</td><td style="text-align:center">亚信科技</td><td style="text-align:center">安全、物联网平台</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">22</td><td style="text-align:center">宝信软件</td><td style="text-align:center">工业物联网</td><td style="text-align:center">上海</td></tr><tr><td style="text-align:center">23</td><td style="text-align:center">中移物联网</td><td style="text-align:center">物联网平台、物联卡连接管理</td><td style="text-align:center">重庆</td></tr><tr><td style="text-align:center">24</td><td style="text-align:center">研华科技</td><td style="text-align:center">系统集成、硬件、软件</td><td style="text-align:center">台湾台北</td></tr><tr><td style="text-align:center">25</td><td style="text-align:center">腾讯云</td><td style="text-align:center">物联网平台、云计算、人工智能</td><td style="text-align:center">广东深圳</td></tr><tr><td style="text-align:center">26</td><td style="text-align:center">途鸽科技</td><td style="text-align:center">AIoT 解决方案、全球通信</td><td style="text-align:center">上海</td></tr><tr><td style="text-align:center">27</td><td style="text-align:center">超图软件</td><td style="text-align:center">地理信息软件、空间智能</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">28</td><td style="text-align:center">盈趣科技</td><td style="text-align:center">工业互联网、智能家居</td><td style="text-align:center">福建厦门</td></tr><tr><td style="text-align:center">29</td><td style="text-align:center">神州泰岳</td><td style="text-align:center">IT 运维、智慧电力、安防</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">30</td><td style="text-align:center">亨通光电</td><td style="text-align:center">光通信、电力传输</td><td style="text-align:center">江苏苏州</td></tr><tr><td style="text-align:center">31</td><td style="text-align:center">蚂蚁数科</td><td style="text-align:center">数字化协作、数智互联</td><td style="text-align:center">浙江杭州</td></tr><tr><td style="text-align:center">32</td><td style="text-align:center">航天信息</td><td style="text-align:center">政府及行业信息化解决方案</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">33</td><td style="text-align:center">达实智能</td><td style="text-align:center">门禁系统、智慧云停车、一卡通</td><td style="text-align:center">广东深圳</td></tr><tr><td style="text-align:center">34</td><td style="text-align:center">英飞拓</td><td style="text-align:center">智慧城市解决方案</td><td style="text-align:center">广东深圳</td></tr><tr><td style="text-align:center">35</td><td style="text-align:center">移远通信</td><td style="text-align:center">蜂窝通信模块</td><td style="text-align:center">上海</td></tr><tr><td style="text-align:center">36</td><td style="text-align:center">商汤科技</td><td style="text-align:center">人工智能软件平台</td><td style="text-align:center">上海</td></tr><tr><td style="text-align:center">37</td><td style="text-align:center">奇安信</td><td style="text-align:center">安全防护</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">38</td><td style="text-align:center">金山云</td><td style="text-align:center">互联网云服务</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">39</td><td style="text-align:center">天翼物联</td><td style="text-align:center">物联网平台</td><td style="text-align:center">江苏南京</td></tr><tr><td style="text-align:center">40</td><td style="text-align:center">荣联科技</td><td style="text-align:center">IT 服务、物联网解决方案</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">41</td><td style="text-align:center">旷视科技</td><td style="text-align:center">智慧物流、智慧工业</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">42</td><td style="text-align:center">银江股份</td><td style="text-align:center">智慧交通</td><td style="text-align:center">浙江杭州</td></tr><tr><td style="text-align:center">43</td><td style="text-align:center">大唐电信</td><td style="text-align:center">智能交通、工业物联网</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">44</td><td style="text-align:center">兆易创新</td><td style="text-align:center">半导体、微控制器、存储器、传感器</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">45</td><td style="text-align:center">TCL科技</td><td style="text-align:center">电子电器制造</td><td style="text-align:center">广东惠州</td></tr><tr><td style="text-align:center">46</td><td style="text-align:center">树根互联</td><td style="text-align:center">工业互联网</td><td style="text-align:center">广东广州</td></tr><tr><td style="text-align:center">47</td><td style="text-align:center">新大陆</td><td style="text-align:center">物联网解决方案</td><td style="text-align:center">福建福州</td></tr><tr><td style="text-align:center">48</td><td style="text-align:center">云赛智联</td><td style="text-align:center">智慧城市综合解决方案</td><td style="text-align:center">上海</td></tr><tr><td style="text-align:center">49</td><td style="text-align:center">芯中芯科技</td><td style="text-align:center">高端智能产品</td><td style="text-align:center">广东深圳</td></tr><tr><td style="text-align:center">50</td><td style="text-align:center">开鸿数字</td><td style="text-align:center">开源鸿蒙（OpenHarmony）生态平台</td><td style="text-align:center">广东深圳</td></tr><tr><td style="text-align:center">51</td><td style="text-align:center">利尔达</td><td style="text-align:center">物联网系统、智能产品解决方案</td><td style="text-align:center">浙江杭州</td></tr><tr><td style="text-align:center">52</td><td style="text-align:center">UIOT超级智慧家</td><td style="text-align:center">全屋智能家居系统</td><td style="text-align:center">上海</td></tr><tr><td style="text-align:center">53</td><td style="text-align:center">中国电科</td><td style="text-align:center">电子装备</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">54</td><td style="text-align:center">宇泛智能</td><td style="text-align:center">家用机器人、机器视觉</td><td style="text-align:center">浙江杭州</td></tr><tr><td style="text-align:center">55</td><td style="text-align:center">银基科技</td><td style="text-align:center">数字钥匙、物联网安全、汽车智能化</td><td style="text-align:center">上海</td></tr><tr><td style="text-align:center">56</td><td style="text-align:center">华工科技</td><td style="text-align:center">激光设备</td><td style="text-align:center">湖北武汉</td></tr><tr><td style="text-align:center">57</td><td style="text-align:center">远望谷</td><td style="text-align:center">RFID 产品、物联网解决方案</td><td style="text-align:center">广东深圳</td></tr><tr><td style="text-align:center">58</td><td style="text-align:center">徐工汉云</td><td style="text-align:center">工业互联网</td><td style="text-align:center">江苏徐州</td></tr><tr><td style="text-align:center">59</td><td style="text-align:center">艾拉比</td><td style="text-align:center">OTA 升级解决方案</td><td style="text-align:center">上海</td></tr><tr><td style="text-align:center">60</td><td style="text-align:center">达闼科技</td><td style="text-align:center">智能机器人</td><td style="text-align:center">上海</td></tr><tr><td style="text-align:center">61</td><td style="text-align:center">智器云</td><td style="text-align:center">物联网应用、大数据分析</td><td style="text-align:center">江苏南京</td></tr><tr><td style="text-align:center">62</td><td style="text-align:center">纯米科技</td><td style="text-align:center">互联网厨电</td><td style="text-align:center">上海</td></tr><tr><td style="text-align:center">63</td><td style="text-align:center">智联安</td><td style="text-align:center">蜂窝物联网芯片</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">64</td><td style="text-align:center">比科奇</td><td style="text-align:center">基带芯片</td><td style="text-align:center">浙江杭州</td></tr><tr><td style="text-align:center">65</td><td style="text-align:center">拓深科技</td><td style="text-align:center">智慧消防</td><td style="text-align:center">浙江杭州</td></tr><tr><td style="text-align:center">66</td><td style="text-align:center">西部智联</td><td style="text-align:center">汽车新能源化、智能网联化</td><td style="text-align:center">陕西渭南</td></tr><tr><td style="text-align:center">67</td><td style="text-align:center">芯翼信息</td><td style="text-align:center">物联网智能终端</td><td style="text-align:center">上海</td></tr><tr><td style="text-align:center">68</td><td style="text-align:center">核芯互联</td><td style="text-align:center">高端的数模混合芯片</td><td style="text-align:center">山东青岛</td></tr><tr><td style="text-align:center">69</td><td style="text-align:center">环天智慧</td><td style="text-align:center">卫星应用、新能源充换电</td><td style="text-align:center">四川眉山</td></tr><tr><td style="text-align:center">70</td><td style="text-align:center">华正信息</td><td style="text-align:center">物联网平台</td><td style="text-align:center">山东青岛</td></tr><tr><td style="text-align:center">71</td><td style="text-align:center">美格智能</td><td style="text-align:center">无线通信模组及解决方案</td><td style="text-align:center">广东深圳</td></tr><tr><td style="text-align:center">72</td><td style="text-align:center">深度智控</td><td style="text-align:center">深度节能、低代码物联网平台</td><td style="text-align:center">江苏南京</td></tr><tr><td style="text-align:center">73</td><td style="text-align:center">宏诚创新</td><td style="text-align:center">射频标签（RFID 技术）、智能硬件</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">74</td><td style="text-align:center">上实龙创</td><td style="text-align:center">智慧城市、产业数字化</td><td style="text-align:center">上海</td></tr><tr><td style="text-align:center">75</td><td style="text-align:center">优碧科技</td><td style="text-align:center">工业物联网、传感器数据采集</td><td style="text-align:center">河南郑州</td></tr><tr><td style="text-align:center">76</td><td style="text-align:center">龙微科技</td><td style="text-align:center">物联网传感器</td><td style="text-align:center">江苏无锡</td></tr><tr><td style="text-align:center">77</td><td style="text-align:center">涂鸦智能</td><td style="text-align:center">智能家居、智能产品解决方案</td><td style="text-align:center">浙江杭州</td></tr><tr><td style="text-align:center">78</td><td style="text-align:center">神州控股</td><td style="text-align:center">计算机硬件、大数据服务</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">79</td><td style="text-align:center">金卡智能</td><td style="text-align:center">智慧燃气、智慧水务</td><td style="text-align:center">浙江杭州</td></tr><tr><td style="text-align:center">80</td><td style="text-align:center">好运达智创</td><td style="text-align:center">智能机器人、AGV 无人运输车</td><td style="text-align:center">北京</td></tr><tr><td style="text-align:center">81</td><td style="text-align:center">中科云墨</td><td style="text-align:center">数字孪生</td><td style="text-align:center">江苏无锡</td></tr><tr><td style="text-align:center">82</td><td style="text-align:center">聆思智能</td><td style="text-align:center">智能终端系统级芯片</td><td style="text-align:center">安徽合肥</td></tr><tr><td style="text-align:center">83</td><td style="text-align:center">德沃智能</td><td style="text-align:center">智能输配电、光伏设备</td><td style="text-align:center">浙江宁波</td></tr><tr><td style="text-align:center">84</td><td style="text-align:center">shiot</td><td style="text-align:center">物联网解决方案</td><td style="text-align:center">上海</td></tr><tr><td style="text-align:center">85</td><td style="text-align:center">飞博赛斯</td><td style="text-align:center">光纤传感器</td><td style="text-align:center">山东济南</td></tr><tr><td style="text-align:center">86</td><td style="text-align:center">微传科技</td><td style="text-align:center">芯片研发、MEMS 传感器</td><td style="text-align:center">江苏常州</td></tr><tr><td style="text-align:center">87</td><td style="text-align:center">驰芯半导体</td><td style="text-align:center">低功耗物联网芯片</td><td style="text-align:center">湖南长沙</td></tr><tr><td style="text-align:center">88</td><td style="text-align:center">青岛未来网络</td><td style="text-align:center">车联网</td><td style="text-align:center">山东青岛</td></tr><tr><td style="text-align:center">89</td><td style="text-align:center">犀云科技</td><td style="text-align:center">物联网私有云解决方案</td><td style="text-align:center">广东深圳</td></tr><tr><td style="text-align:center">90</td><td style="text-align:center">玖玖盾</td><td style="text-align:center">物联网安全防护技术</td><td style="text-align:center">江苏常州</td></tr><tr><td style="text-align:center">91</td><td style="text-align:center">芯盟科技</td><td style="text-align:center">异构集成芯片</td><td style="text-align:center">浙江嘉兴</td></tr><tr><td style="text-align:center">92</td><td style="text-align:center">紫光展锐</td><td style="text-align:center">集成电路芯片设计</td><td style="text-align:center">上海</td></tr><tr><td style="text-align:center">93</td><td style="text-align:center">天津鲲鹏信息</td><td style="text-align:center">物流供应链全程可视化</td><td style="text-align:center">天津</td></tr><tr><td style="text-align:center">94</td><td style="text-align:center">禹联网络</td><td style="text-align:center">物流生态链数字化</td><td style="text-align:center">安徽蚌埠</td></tr><tr><td style="text-align:center">95</td><td style="text-align:center">清蓉深瞳</td><td style="text-align:center">能源传感、装备智能化</td><td style="text-align:center">四川成都</td></tr><tr><td style="text-align:center">96</td><td style="text-align:center">希微科技</td><td style="text-align:center">半导体、Wi-Fi 6 芯片</td><td style="text-align:center">重庆</td></tr><tr><td style="text-align:center">97</td><td style="text-align:center">特斯联</td><td style="text-align:center">城市级移动物联网平台</td><td style="text-align:center">重庆</td></tr><tr><td style="text-align:center">98</td><td style="text-align:center">必博半导体</td><td style="text-align:center">半导体、长距离光电转换传输芯片</td><td style="text-align:center">浙江杭州</td></tr><tr><td style="text-align:center">99</td><td style="text-align:center">健乔智能科技</td><td style="text-align:center">自动售货机设备</td><td style="text-align:center">安徽合肥</td></tr><tr><td style="text-align:center">100</td><td style="text-align:center">昇启科技</td><td style="text-align:center">高级别自动驾驶仿真工业软件</td><td style="text-align:center">广东深圳</td></tr></tbody></table>
+<p>在 Top 100 中，北京的企业有 24 家，浙江 15 家，上海 14 家，广东 14 家，江苏 10 家，其他城市 23 家。</p>
+<p>如今，人工智能与物联网（AIoT）的结合已成为推动经济社会数字化转型的重要引擎，作为 Top 100 的物联网行业的领军企业，希望上榜企业将继续努力，为经济社会数字化转型贡献更多力量。</p>]]></content:encoded>
+            <category>行业</category>
+            <category>物联网</category>
+        </item>
+    </channel>
+</rss>

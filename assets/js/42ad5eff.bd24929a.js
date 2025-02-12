@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocusaurus=self.webpackChunkdocusaurus||[]).push([[75802],{58443:s=>{s.exports=JSON.parse('{"name":"docusaurus-plugin-content-docs","id":"openwrt"}')}}]);

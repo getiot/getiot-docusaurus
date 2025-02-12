@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocusaurus=self.webpackChunkdocusaurus||[]).push([[58516],{7598:e=>{e.exports=JSON.parse('{"label":"weekly","permalink":"/weekly/tags/weekly","allTagsPath":"/weekly/tags","count":7,"unlisted":false}')}}]);
