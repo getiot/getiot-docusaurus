@@ -13,7 +13,7 @@
         <link href="https://getiot.tech/news/deepseek-open-source-week-202502"/>
         <updated>2025-03-01T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[上周，DeepSeek 开源周（Open Source Week）发布了多个开源代码库，以完全透明的方式与全球开发者社区分享他们的研究进展，加速行业发展进程。不得不说，DeepSeek 在开源大模型上的贡献，让它越来越像真正的 OpenAI，这种纯粹的创业精神和开源创新的极客精神，值得赞叹！]]></summary>
-        <content type="html"><![CDATA[<p><img decoding="async" loading="lazy" src="https://static.getiot.tech/DeepSeek-banner.webp#center-600" alt="" class="img_ev3q"></p>
+        <content type="html"><![CDATA[<p><img decoding="async" loading="lazy" src="https://static.getiot.tech/DeepSeek-banner.webp#center" alt="" class="img_ev3q"></p>
 <p>上周，DeepSeek 开源周（Open Source Week）发布了多个开源代码库，以完全透明的方式与全球开发者社区分享他们的研究进展，加速行业发展进程。不得不说，DeepSeek 在开源大模型上的贡献，让它越来越像真正的 OpenAI，这种纯粹的创业精神和开源创新的极客精神，值得赞叹！</p>
 <p>今天，我们一起来盘点 DeepSeek 开源周都发布了哪些项目，方便还不了解的小伙伴们跟上脚步。</p>
 <h2 class="anchor anchorWithStickyNavbar_LWe7" id="flashmla">FlashMLA<a href="https://getiot.tech/news/deepseek-open-source-week-202502#flashmla" class="hash-link" aria-label="FlashMLA的直接链接" title="FlashMLA的直接链接">​</a></h2>
