@@ -168,7 +168,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.13.24/dist/katex.min.css" integrity="sha384-odtC+0UGzzFL/6PNoE8rX/SPcQDXBJ+uRepguP4QkPCm2LBxH3FA3y+fKSiJ+AmM" crossorigin="anonymous">
 <script src="https://hm.baidu.com/hm.js?357825fef31b27ef52b5fca13f359b25" async></script>
 <script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3396347538857110" async crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/css/styles.19831900.css">
-<script src="/assets/js/runtime~main.d13a5745.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.32ae9eb8.js" defer="defer"></script>
 <script src="/assets/js/main.a78fdff1.js" defer="defer"></script>
 </head>
 <body class="navigation-with-keyboard">
@@ -200,21 +200,17 @@
 </li>
 <li>
 <p><strong>高效查找</strong></p>
-</li>
-<li>
-<p>无需扫描整个文件即可提取数据</p>
-</li>
-<li>
-<p>快速访问已索引的摘要数据</p>
+<ul>
+<li>无需扫描整个文件即可提取数据</li>
+<li>快速访问已索引的摘要数据</li>
+</ul>
 </li>
 <li>
 <p><strong>自包含文件</strong></p>
-</li>
-<li>
-<p>将所有消息模式嵌入文件中</p>
-</li>
-<li>
-<p>解码无需额外依赖</p>
+<ul>
+<li>将所有消息模式嵌入文件中</li>
+<li>解码无需额外依赖</li>
+</ul>
 </li>
 </ul>
 <h2 class="anchor anchorWithStickyNavbar_LWe7" id="关键特性">关键特性<a href="#关键特性" class="hash-link" aria-label="关键特性的直接链接" title="关键特性的直接链接">​</a></h2>
@@ -224,7 +220,7 @@
 <li><strong>高性能写入</strong>：MCAP 采用行式、追加式设计，以最小化磁盘 I/O 操作，并降低在非正常关机时数据损坏的风险。</li>
 <li><strong>自包含性</strong>：MCAP 将消息模式与数据一同存储，因此即使随着代码库的演变，文件在未来仍可读取。</li>
 <li><strong>高效查找</strong>：MCAP 文件包含一个可选的索引，允许快速、高效地读取，即使在低带宽的互联网连接下也是如此。</li>
-<li><strong>可选压缩</strong>：你可以选择 LZ4 或 Zstandard 进行基于块的压缩，同时仍然支持高效的索引读取。</li>
+<li><strong>可选压  缩</strong>：你可以选择 LZ4 或 Zstandard 进行基于块的压缩，同时仍然支持高效的索引读取。</li>
 <li><strong>广泛的语言支持</strong>：C++、Go、Python、Rust、Swift 和 TypeScript 等语言均提供原生的读写库。</li>
 <li><strong>灵活性</strong>：你可以配置诸如分块、索引、CRC 校验和和压缩等可选功能，以为你的应用程序做出正确的权衡。</li>
 <li><strong>生产级</strong>：从自动驾驶汽车到无人机，各种公司都在生产中使用 MCAP，它还是 ROS 2 的默认日志格式。</li>
@@ -261,7 +257,7 @@
 <h3 class="anchor anchorWithStickyNavbar_LWe7" id="magic">Magic<a href="#magic" class="hash-link" aria-label="Magic的直接链接" title="Magic的直接链接">​</a></h3>
 <p>MCAP 文件必须以以下<a href="https://en.wikipedia.org/wiki/File_format#Magic_number" target="_blank" rel="noopener noreferrer">魔法字节</a>（magic bytes）开始和结束：</p>
 <div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_biex"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">0x89, M, C, A, P, 0x30, </span><span class="token punctuation" style="color:#393A34">\</span><span class="token plain">r, </span><span class="token punctuation" style="color:#393A34">\</span><span class="token plain">n</span><br></span></code></pre><div class="buttonGroup__atx"><button type="button" aria-label="复制代码到剪贴板" title="复制" class="clean-btn"><span class="copyButtonIcons_eSgA" aria-hidden="true"><svg viewBox="0 0 24 24" class="copyButtonIcon_y97N"><path fill="currentColor" d="M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z"></path></svg><svg viewBox="0 0 24 24" class="copyButtonSuccessIcon_LjdS"><path fill="currentColor" d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"></path></svg></span></button></div></div></div>
-<p>“MCAP”后面的字节 <code>0x30</code> 是主版本字节，它是 ASCII 字符 <code>0</code>。对本规范文档的任何更改（  即向记录添加字段、引入新记录）都将在主版本中二进制向后兼容。</p>
+<p>“MCAP”后面的字节 <code>0x30</code> 是主版本字节，它是 ASCII 字符 <code>0</code>。对本规范文档的任何更改（即向记录  添加字段、引入新记录）都将在主版本中二进制向后兼容。</p>
 <h3 class="anchor anchorWithStickyNavbar_LWe7" id="header">Header<a href="#header" class="hash-link" aria-label="Header的直接链接" title="Header的直接链接">​</a></h3>
 <p>前导魔法字节之后的第一个记录是<a href="https://mcap.dev/spec#header-op0x01" target="_blank" rel="noopener noreferrer">头</a>记录（Header）。</p>
 <div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_biex"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">&lt;0x01&gt;&lt;record content length&gt;&lt;record&gt;</span><br></span></code></pre><div class="buttonGroup__atx"><button type="button" aria-label="复制代码到剪贴板" title="复制" class="clean-btn"><span class="copyButtonIcons_eSgA" aria-hidden="true"><svg viewBox="0 0 24 24" class="copyButtonIcon_y97N"><path fill="currentColor" d="M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z"></path></svg><svg viewBox="0 0 24 24" class="copyButtonSuccessIcon_LjdS"><path fill="currentColor" d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"></path></svg></span></button></div></div></div>
@@ -324,7 +320,7 @@
 <li>mcap-cli：跨平台命令行工具</li>
 <li>AWS RoboMaker：原生云存储支持</li>
 </ul>
-<p>随着 IEEE 正在制定的 P3196 机器人数据标准，MCAP 正在演进为行业基础架构的重要组成。其设计哲学启示我们：优秀的数据格式应该在存储效率与读取便 利间找到平衡，这正是 MCAP 在机器人革命中脱颖而出的关键。</p>
+<p>随着 IEEE 正在制定的 P3196 机器人数据标准，MCAP 正在演进为行业基础架构的重要组成。其设计哲学启示我们：优秀的数据格式应该在存储效率与读取便利间找到 平衡，这正是 MCAP 在机器人革命中脱颖而出的关键。</p>
 <h2 class="anchor anchorWithStickyNavbar_LWe7" id="相关链接">相关链接<a href="#相关链接" class="hash-link" aria-label="相关链接的直接链接" title="相关链接的直接链接">​</a></h2>
 <ul>
 <li>MCAP 官网：<a href="https://mcap.dev" target="_blank" rel="noopener noreferrer">https://mcap.dev</a></li>
