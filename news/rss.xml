@@ -247,7 +247,7 @@
 <h2 class="anchor anchorWithStickyNavbar_LWe7" id="vxworks">VxWorks<a href="https://getiot.tech/news/2025-best-rtos-top20#vxworks" class="hash-link" aria-label="VxWorks的直接链接" title="VxWorks的直接链接">​</a></h2>
 <p>VxWorks 不是开源的，而是一个商业 RTOS。它支持许多 CPU 架构，包括 AMD、Intel、POWER、ARM 和 RISC-V，支持多核非对称多处理（AMP）、对称多处理（SMP）、混合模式和多操作系统配置。</p>
 <p>VxWorks 有着超高的实时性能，任务调度的延迟极低，在通信、航空航天这类对响应速度要求苛刻的领域备受青睐。无论是高端的航空机载计算机，还是工业通信基站主控板，都能稳定适配。</p>
-<h2 class="anchor anchorWithStickyNavbar_LWe7" id="embos">embOS<a href="https://getiot.tech/news/2025-best-rtos-top20#embos" class="hash-link" aria-label="embOS的直接链接" title="embOS的直接链接">​</a></h2>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="embos">embOS<a href="https://getiot.tech/news/2025-best-rtos-top20#embos" class="hash-link" aria-label="embOS的直接链接" title="embOS��的直接链接">​</a></h2>
 <p>embOS 由德国公司 Segger 开发的 RTOS，该公司专注于嵌入式系统调试设备。embOS 的主要重点是工业和汽车应用，它具有零中断延迟、最小内存消耗和优化的高速 RAM 和 ROM 使用。它还可以在具有8位、16位和32位处理器的平台上使用，因此在不同的 CPU 上具有很高的可移植性。</p>
 <h2 class="anchor anchorWithStickyNavbar_LWe7" id="threadx">ThreadX<a href="https://getiot.tech/news/2025-best-rtos-top20#threadx" class="hash-link" aria-label="ThreadX的直接链接" title="ThreadX的直接链接">​</a></h2>
 <p>ThreadX 是专为嵌入式物联网应用定制的高级 RTOS，2023年微软 Azure 将其在 MIT 许可证下开源，并捐赠给 Eclipse 基金会。它是最受欢迎的 RTOS之一，在全球数十亿产品中部署，并广泛用于从消费设备到医疗电子和工业控制等各种应用。</p>
@@ -515,7 +515,7 @@
 <li>北京大成（上海）律师事务所合伙人</li>
 </ul>
 <p>推荐理由：2023 ALB CHINA 客户首选律师，多起案件入选省级十大知识产权典型案例，发布《自由和开源软件法律报告（中国）》。同时，他也在木兰开源社区、开源社、天工开物开源基金会等多个开源组织活跃，积极布道开源治理知识与实践。</p>
-<h2 class="anchor anchorWithStickyNavbar_LWe7" id="参考">参考<a href="https://getiot.tech/news/2024-opensource-pioneer-top33-in-china#%E5%8F%82%E8%80%83" class="hash-link" aria-label="参考的直接链接" title="参考的直接链接">​</a></h2>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="参考">参考<a href="https://getiot.tech/news/2024-opensource-pioneer-top33-in-china#%E5%8F%82%EF%BF%BD%EF%BF%BD%E8%80%83" class="hash-link" aria-label="参考的直接链接" title="参考的直接链接">​</a></h2>
 <ul>
 <li><a href="https://mp.weixin.qq.com/s/pcF0UC4044UOeEDBXZ-ahA" target="_blank" rel="noopener noreferrer">2024 中国开源先锋 33 人之心尖上的开源人物 - 开源社</a></li>
 </ul>]]></content:encoded>

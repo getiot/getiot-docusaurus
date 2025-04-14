@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocusaurus=self.webpackChunkdocusaurus||[]).push([[37331],{10421:s=>{s.exports=JSON.parse('{"name":"docusaurus-plugin-content-docs","id":"opencv"}')}}]);

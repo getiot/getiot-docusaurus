@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocusaurus=self.webpackChunkdocusaurus||[]).push([[795],{55069:s=>{s.exports=JSON.parse('{"name":"docusaurus-plugin-content-docs","id":"sensor-module"}')}}]);

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocusaurus=self.webpackChunkdocusaurus||[]).push([[70261],{24280:s=>{s.exports=JSON.parse('{"name":"docusaurus-plugin-content-docs","id":"geography"}')}}]);

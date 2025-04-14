@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkdocusaurus=self.webpackChunkdocusaurus||[]).push([[69736],{13432:s=>{s.exports=JSON.parse('{"label":"IoT","permalink":"/weekly/tags/io-t","allTagsPath":"/weekly/tags","count":7,"unlisted":false}')}}]);

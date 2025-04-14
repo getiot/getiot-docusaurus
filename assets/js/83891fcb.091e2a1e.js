@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkdocusaurus=self.webpackChunkdocusaurus||[]).push([[81111],{5730:s=>{s.exports=JSON.parse('{"name":"docusaurus-plugin-content-docs","id":"kicad"}')}}]);

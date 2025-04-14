@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocusaurus=self.webpackChunkdocusaurus||[]).push([[18121],{68070:s=>{s.exports=JSON.parse('{"tags":[{"label":"\u91cc\u7a0b\u7891","permalink":"/blog/tags/\u91cc\u7a0b\u7891","count":2}]}')}}]);

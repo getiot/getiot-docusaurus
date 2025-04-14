@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocusaurus=self.webpackChunkdocusaurus||[]).push([[72552],{45056:s=>{s.exports=JSON.parse('{"blogBasePath":"/weekly","blogTitle":"\u7269\u8054\u7f51\u5468\u520a","authorsListPath":"/weekly/authors"}')}}]);

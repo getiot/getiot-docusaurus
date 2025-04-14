@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocusaurus=self.webpackChunkdocusaurus||[]).push([[82204],{8585:s=>{s.exports=JSON.parse('{"name":"docusaurus-plugin-content-docs","id":"openresty"}')}}]);
