@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocusaurus=self.webpackChunkdocusaurus||[]).push([[83264],{55900:u=>{u.exports=JSON.parse('{"authors":[{"name":"\u963f\u57fa\u7c73\u4e1c","title":"Founder of GetIoT.tech","url":"https://github.com/luhuadong","imageURL":"https://avatars.githubusercontent.com/u/13601124","key":"rudy","page":null,"count":9}]}')}}]);
