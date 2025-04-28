@@ -1,0 +1,43 @@
+<svg width="200.000000" height="200.000000" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<filter id="filter_8_3_dd" x="38.000000" y="85.000000" width="133.000000" height="97.157410" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+			<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+			<feOffset dx="4" dy="6"/>
+			<feGaussianBlur stdDeviation="3.33333"/>
+			<feComposite in2="hardAlpha" operator="out" k2="-1" k3="1"/>
+			<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+			<feBlend mode="normal" in2="BackgroundImageFix" result="effect_dropShadow_1"/>
+			<feBlend mode="normal" in="SourceGraphic" in2="effect_dropShadow_1" result="shape"/>
+		</filter>
+		<filter id="filter_8_4_dd" x="61.000000" y="29.000000" width="87.000000" height="87.000000" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+			<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+			<feOffset dx="4" dy="6"/>
+			<feGaussianBlur stdDeviation="3.33333"/>
+			<feComposite in2="hardAlpha" operator="out" k2="-1" k3="1"/>
+			<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+			<feBlend mode="normal" in2="BackgroundImageFix" result="effect_dropShadow_1"/>
+			<feBlend mode="normal" in="SourceGraphic" in2="effect_dropShadow_1" result="shape"/>
+		</filter>
+		<clipPath id="clip8_1">
+			<rect id="default-avatar" width="200.000000" height="200.000000" fill="white" fill-opacity="0"/>
+		</clipPath>
+	</defs>
+	<rect id="default-avatar" width="200.000000" height="200.000000" fill="#E8FFFF" fill-opacity="1.000000"/>
+	<g clip-path="url(#clip8_1)">
+		<circle id="椭圆 1" cx="100.000000" cy="100.000000" r="100.000000" fill="#E8FFFF" fill-opacity="1.000000"/>
+		<g filter="url(#filter_8_3_dd)">
+			<path id="椭圆 2" d="M44 141C44 126.25 50.66 112.94 61.38 103.48C71.53 94.51 85.31 89 100.5 89C115.68 89 129.46 94.51 139.61 103.48C150.33 112.94 157 126.25 157 141C157 169.71 131.7 166 100.5 166C69.29 166 44 169.71 44 141Z" fill="#C4C4C4" fill-opacity="0" fill-rule="evenodd"/>
+			<path id="椭圆 2" d="M44 141C44 126.25 50.66 112.94 61.38 103.48C71.53 94.51 85.31 89 100.5 89C115.68 89 129.46 94.51 139.61 103.48C150.33 112.94 157 126.25 157 141C157 166.68 136.76 166.42 110.17 166.08C107.02 166.04 103.79 166 100.5 166C97.2 166 93.97 166.04 90.82 166.08C64.23 166.42 44 166.68 44 141ZM110.22 162.08Q103.82 162 100.5 162Q97.17 162 90.77 162.08Q66.51 162.39 58.82 159.54Q55.26 158.23 52.87 155.77Q48 150.75 48 141Q48 132.29 50.93 124.72Q54.85 114.58 64.02 106.47Q70.4 100.84 77.82 97.56Q88.15 93 100.5 93Q112.84 93 123.17 97.56Q130.59 100.84 136.97 106.47Q146.14 114.58 150.07 124.72Q153 132.29 153 141Q153 150.75 148.12 155.77Q145.73 158.23 142.17 159.54Q134.48 162.39 110.22 162.08Z" fill="#004794" fill-opacity="1.000000" fill-rule="evenodd"/>
+		</g>
+		<g filter="url(#filter_8_4_dd)">
+			<circle id="椭圆 3" cx="100.500000" cy="66.500000" r="33.500000" fill="#E8FFFF" fill-opacity="1.000000"/>
+			<circle id="椭圆 3" cx="100.500000" cy="66.500000" r="31.500000" stroke="#004794" stroke-opacity="1.000000" stroke-width="4.000000"/>
+			<circle id="椭圆 3" cx="100.500000" cy="66.500000" r="31.500000" stroke="#6F4E37" stroke-opacity="0" stroke-width="4.000000"/>
+		</g>
+	</g>
+</svg>

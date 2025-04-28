@@ -1,0 +1,16 @@
+{
+  "luhuadong": {
+    "name": "阿基米东",
+    "url": "https://github.com/luhuadong",
+    "image_url": "https://static.getiot.tech/luhuadong_256px.jpg",
+    "bio": "INTJ，电气工程专业毕业，Linux 爱好者，从画电路板到写嵌入式软件，是 RT-Thread、LVGL 等开源项目的贡献者，后来自学 Python 数据分析，逐步掌握 Web 前后端开发，现在正在研究 AI 应用技术。一直在学习，对技术始终保持热忱，希望掌握更多魔法并将其应用在正确的事情上，用技术解决一些社会问题。"
+  },
+  "getiot": {
+    "name": "灯儿",
+    "title": "技术作者",
+    "url": "https://getiot.tech",
+    "image_url": "/img/default-avatar.svg",
+    "bio": "INTJ，程序员，有梦想的打工人。",
+    "copyright": "本站所有文章除特别声明外，均采用 (CC)BY-NC-SA 许可协议。转载请注明出处！"
+  }
+}
