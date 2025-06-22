@@ -3,6 +3,12 @@
     "name": "阿基米东",
     "url": "https://github.com/luhuadong",
     "image_url": "https://static.getiot.tech/luhuadong_256px.jpg",
+    "bio": "INTJ，软件工程师，系统架构师，Linux 爱好者，擅长嵌入式开发、Web 和 App 开发，参与过一些开源项目，曾在通信、汽车、机器人领域工作，目前正在创业。关注创新教育、环境保护、贫富差距、人口老龄等社会议题。"
+  },
+  "lhd": {
+    "name": "阿基米东",
+    "url": "https://github.com/luhuadong",
+    "image_url": "https://static.getiot.tech/luhuadong_256px.jpg",
     "bio": "INTJ，电气工程专业毕业，Linux 爱好者，从画电路板到写嵌入式软件，是 RT-Thread、LVGL 等开源项目的贡献者，后来自学 Python 数据分析，逐步掌握 Web 前后端开发，现在正在研究 AI 应用技术。一直在学习，对技术始终保持热忱，希望掌握更多魔法并将其应用在正确的事情上，用技术解决一些社会问题。"
   },
   "getiot": {
